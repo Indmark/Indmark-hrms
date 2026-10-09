@@ -1,0 +1,10 @@
+{
+  "name": "Indmark: Anusyuti: HRMS",
+  "description": "HR Management System for Indmark\n",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
