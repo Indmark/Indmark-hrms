@@ -1,0 +1,593 @@
+{
+  "source": "Attendance Sheet Excel ..xls",
+  "month": "2026-11",
+  "employees": [
+    {
+      "employeeCode": "IND180",
+      "name": "Pramod Sathe",
+      "dailyRate": 620.0,
+      "hourlyRate": 77.5,
+      "days": [
+        {
+          "date": "2026-11-01",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-02",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-03",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-04",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-05",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-06",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-07",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-08",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-09",
+          "status": "PH"
+        },
+        {
+          "date": "2026-11-10",
+          "status": "PH"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "PH"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "A"
+        },
+        {
+          "date": "2026-11-13",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-14",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-15",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-16",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-17",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-18",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 0.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-19",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-20",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-21",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-22",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-23",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-24",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-25",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-26",
+          "status": "P",
+          "in": "08:00",
+          "out": "17:30",
+          "grossHours": 9.5,
+          "lunchHours": 0.5,
+          "workHours": 9.0,
+          "otHours": 1.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-27",
+          "status": "P",
+          "in": "08:00",
+          "out": "17:30",
+          "grossHours": 9.5,
+          "lunchHours": 0.5,
+          "workHours": 9.0,
+          "otHours": 1.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-28",
+          "status": "P",
+          "in": "06:00",
+          "out": "17:30",
+          "grossHours": 11.5,
+          "lunchHours": 0.5,
+          "workHours": 11.0,
+          "otHours": 3.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-29",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        }
+      ],
+      "sheetTotals": {
+        "paidDays": 24.0,
+        "basicEarning": 14880.0,
+        "arrears": 0.0,
+        "earning": 17902.5,
+        "pfEmployee": 17878.5,
+        "esiEmployee": 134.26874999999998,
+        "pt": 200.0,
+        "net": -310.26874999999995,
+        "pfEmployer": 0.0,
+        "esiEmployer": 581.8312500000001,
+        "ctc": 18484.33125,
+        "otHours": 39.0,
+        "otAmount": 3022.5
+      }
+    },
+    {
+      "employeeCode": "IND181",
+      "name": "Vishambhar Dandotiya",
+      "dailyRate": 920.0,
+      "hourlyRate": 115.0,
+      "days": [
+        {
+          "date": "2026-11-01",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-02",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.0,
+          "workHours": 12.0,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-03",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.0,
+          "workHours": 12.0,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-04",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.0,
+          "workHours": 12.0,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-05",
+          "status": "P",
+          "in": "08:00",
+          "out": "16:30",
+          "grossHours": 8.5,
+          "lunchHours": 0.5,
+          "workHours": 8.0,
+          "otHours": 0.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-06",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-07",
+          "status": "P",
+          "in": "08:00",
+          "out": "16:30",
+          "grossHours": 8.5,
+          "lunchHours": 0.5,
+          "workHours": 8.0,
+          "otHours": 0.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-08",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-09",
+          "status": "PH"
+        },
+        {
+          "date": "2026-11-10",
+          "status": "PH"
+        },
+        {
+          "date": "2026-11-11",
+          "status": "PH"
+        },
+        {
+          "date": "2026-11-12",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-13",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.0,
+          "workHours": 12.0,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-14",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.0,
+          "workHours": 12.0,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-15",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-16",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-17",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-18",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-19",
+          "status": "P",
+          "in": "08:00",
+          "out": "18:30",
+          "grossHours": 10.5,
+          "lunchHours": 0.5,
+          "workHours": 10.0,
+          "otHours": 2.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-20",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-21",
+          "status": "P",
+          "in": "08:00",
+          "out": "08:00",
+          "grossHours": 24.0,
+          "lunchHours": 0.0,
+          "workHours": 24.0,
+          "otHours": 16.0,
+          "overnight": true
+        },
+        {
+          "date": "2026-11-22",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-23",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-24",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-25",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-26",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-27",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-28",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        },
+        {
+          "date": "2026-11-29",
+          "status": "WO"
+        },
+        {
+          "date": "2026-11-30",
+          "status": "P",
+          "in": "08:00",
+          "out": "20:00",
+          "grossHours": 12.0,
+          "lunchHours": 0.5,
+          "workHours": 11.5,
+          "otHours": 4.0,
+          "overnight": false
+        }
+      ],
+      "sheetTotals": {
+        "paidDays": 25.0,
+        "basicEarning": 23000.0,
+        "arrears": 0.0,
+        "earning": 33120.0,
+        "pfEmployee": 3000.0,
+        "esiEmployee": 500.0,
+        "pt": 200.0,
+        "net": 29420.0,
+        "pfEmployer": 3250.0,
+        "esiEmployer": 1076.4,
+        "ctc": 37446.4,
+        "otHours": 88.0,
+        "otAmount": 10120.0
+      }
+    }
+  ]
+}

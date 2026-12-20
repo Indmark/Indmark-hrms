@@ -1,0 +1,349 @@
+{
+  "source": "Weekly Off Master File.xlsx",
+  "weeklyOffs": [
+    {
+      "employeeCode": "IND009",
+      "name": "Sudarshan Vitthal Ghodekar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND010",
+      "name": "Vinayak Narayan Shekatkar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND011",
+      "name": "Vishal Pravin Patil",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND071",
+      "name": "Vishal Kumar Ashok Kumar Gupta",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND064",
+      "name": "Shilpa Rajendra Shirnath",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND078",
+      "name": "Suraj Bhimrao Ingale",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND081",
+      "name": "Nikhil Ashok Kumar Sharma",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND093",
+      "name": "Vishwajeet Pradeepkumar Wasnik",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND110",
+      "name": "Sachin Basavraj Swami",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND151",
+      "name": "Abhishek Baliram Kumbhar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND166",
+      "name": "Atul Rajendra Rokde",
+      "weeklyOff": "Thursday"
+    },
+    {
+      "employeeCode": "IND173",
+      "name": "Kavita Anil Kivalekar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND175",
+      "name": "Anagha Sanjay Pawar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND128",
+      "name": "Soham Balkrishna Dhumal",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND180",
+      "name": "Pramod Popat Sathe",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND181",
+      "name": "Vishambhar Vidhyaram Dandotiya",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND004",
+      "name": "Sudhakar Vitthalrao Suryavanshi",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND002",
+      "name": "Yogesh Maruti Bhosale",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND003",
+      "name": "Dipak Dattatray Kure",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND061",
+      "name": "Amol Laxman Bharmal",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND060",
+      "name": "Dilip Shrikrishna Patil",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND085",
+      "name": "Sanjay Kumar Parida",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND083",
+      "name": "Digvijay Sadashiv Rangari",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND059",
+      "name": "Yogesh Damodar Gorde",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND100",
+      "name": "Rahul Shankar Vaidye",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND076",
+      "name": "Nikhil Rajendra Waghule",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND020",
+      "name": "Suresh Subarao Nangare",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND134",
+      "name": "Baban Devram Jadhav",
+      "weeklyOff": "Friday"
+    },
+    {
+      "employeeCode": "IND113",
+      "name": "Omkar Madhukar Patalave",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND117",
+      "name": "Manoj Marutrao Ladkat",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND112",
+      "name": "Rajjanlal Ram Milan",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND119",
+      "name": "Giridas Nagnath Bandgar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND120",
+      "name": "Nilesh Kumar Mishra",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND142",
+      "name": "Uttam Kumar Raju Pradhan",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND001",
+      "name": "Santosh Chintaman Waje",
+      "weeklyOff": "Saturday"
+    },
+    {
+      "employeeCode": "IND122",
+      "name": "Vaibhav Arjun Ghadge",
+      "weeklyOff": "Thursday"
+    },
+    {
+      "employeeCode": "IND027",
+      "name": "Din Bandu Das",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND062",
+      "name": "Bipin Omprakash Yadav",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND067",
+      "name": "Nitin Supanda Dode",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND079",
+      "name": "Vaibhav Suresh Dode",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND155",
+      "name": "Bhagyashri Hemant Kulkarni",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND164",
+      "name": "Hiraj Shrihari Bhore",
+      "weeklyOff": "Monday"
+    },
+    {
+      "employeeCode": "IND170",
+      "name": "Durgesh Somnath Walunj",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND171",
+      "name": "Yuvraj Sitaram Mashkhe",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND177",
+      "name": "Dnyaneshwar Mohanrao Bhutampalle",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND179",
+      "name": "Shyam Bahadur",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND182",
+      "name": "Sanket Sunilrao Deshmukh",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND184",
+      "name": "Amol Ramchandra Deshmukh",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND188",
+      "name": "Akash Kamlesh Sahani",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND190",
+      "name": "Ramesh Bhausaheb Aher",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND195",
+      "name": "Ranjan Kumar Behera",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND196",
+      "name": "Asha Sunil Raut",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND094",
+      "name": "Amolkumar Baban Awari",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND109",
+      "name": "Sudhakar Bhagwan Hambarde",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND153",
+      "name": "Amit Kumar Ghanshyam Tiwari",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND152",
+      "name": "Vrushali Nitin Ghare",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND185",
+      "name": "Bhimrao Prabhakar Goswami",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND189",
+      "name": "Akshay Rajendra Wajge",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND191",
+      "name": "Shubham Shankar Rajguru",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND193",
+      "name": "Aditya Laxman Pawar",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "employeeCode": "IND194",
+      "name": "Abhijit Kerba Borkar",
+      "weeklyOff": "Sunday"
+    }
+  ],
+  "notInRoster": [
+    {
+      "sheetCode": "IND072",
+      "name": "Urmila Vilas Ghotre",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "sheetCode": "IND159",
+      "name": "Nisha Dayanand Sharma",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "sheetCode": "IND066",
+      "name": "Hanmant Khashaba Thorat",
+      "weeklyOff": "Sunday"
+    },
+    {
+      "sheetCode": "IND038",
+      "name": "Pratiksha Bhimrao Kadam",
+      "weeklyOff": "Sunday"
+    }
+  ],
+  "codeCorrections": [
+    {
+      "sheetCode": "IND183",
+      "employeeCode": "IND184",
+      "name": "Amol Ramchandra Deshmukh"
+    },
+    {
+      "sheetCode": "IND194",
+      "employeeCode": "IND195",
+      "name": "Ranjan Kumar behera"
+    },
+    {
+      "sheetCode": "IND195",
+      "employeeCode": "IND196",
+      "name": "Asha Sunil Raut"
+    }
+  ]
+}
