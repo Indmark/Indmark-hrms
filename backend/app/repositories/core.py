@@ -3,31 +3,10 @@ import re
 from datetime import datetime, timedelta, timezone
 from typing import List, Optional
 
-from app.core.config import settings
-from app.core.security import hash_password
 from app.core.utils import full_name, js_round, local_hhmm, now_iso, now_ms, parse_ts, rand_int, today_utc
 from app.db.store import store
 from app.services.geofence import distance_from_office, is_valid_fix, is_within_office
 from app.services.overtime import compute_shift_credit, gross_minutes_between
-from app.services.work_locations import DEFAULT_WORK_LOCATION
-
-# Demo accounts, recreated on login if missing.
-DEMO_ACCOUNTS = {
-    "admin@indmarkgroup.com": ("ADMIN", "Indmark", "Admin", "Admin@12345", "RHA-001", "Executive Board", "Chief Executive Officer"),
-    "omkar@greenticker.in": ("ADMIN", "Indmark", "Admin", "Admin@12345", "RHA-001", "Executive Board", "Chief Executive Officer"),
-    "hr@anusyuti.com": ("ADMIN", "Aditya", "Kapoor", "HR@12345", "RHA-008", "People Operations & HR", "Senior HR Operations Lead"),
-    "manager@anusyuti.com": ("ADMIN", "Arjun", "Khanna", "Manager@12345", "RHA-012", "Engineering & Technology", "Engineering Manager"),
-    "employee@anusyuti.com": ("EMPLOYEE", "Rohan", "Verma", "Employee@12345", "RHA-101", "Engineering & Technology", "Senior Software Engineer"),
-    "newhire@anusyuti.com": ("EMPLOYEE", "Ishita", "Iyer", "NewHire@12345", "RHA-201", "Product & Design", "Product Designer"),
-}
-
-
-def demo_password(email: str) -> Optional[str]:
-    """Demo passwords keep working in development only."""
-    if settings.is_production:
-        return None
-    cfg = DEMO_ACCOUNTS.get(email)
-    return cfg[3] if cfg else None
 
 
 # ------------------------------------------------------------------ users & employees
@@ -38,33 +17,7 @@ def find_user_by_email(email: str) -> Optional[dict]:
     for u in store.users.values():
         if (u.get("email") or "").strip().lower() == clean:
             return u
-    if settings.is_production:
-        return None
-
-    cfg = DEMO_ACCOUNTS.get(clean)
-    if not cfg:
-        return None
-    role, first, last, password, emp_code, dept, desig = cfg
-    org_id = next(iter(store.organizations), "org_zenith_hq")
-    user_id, emp_id = f"usr_{role.lower()}_auto", f"emp_{role.lower()}_auto"
-    is_new_hire = role == "EMPLOYEE" and clean == "newhire@anusyuti.com"
-    user = {
-        "_id": user_id, "email": clean, "passwordHash": hash_password(password), "firstName": first, "lastName": last,
-        "role": role, "organizationId": org_id, "employeeId": emp_id, "onboardingCompleted": not is_new_hire,
-        "onboardingStep": 1 if is_new_hire else 9, "orgSetupCompleted": True, "orgSetupStep": 4, "isActive": True,
-        "createdAt": now_iso(), "updatedAt": now_iso(),
-    }
-    store.users[user_id] = user
-    if emp_id not in store.employees:
-        store.employees[emp_id] = {
-            "_id": emp_id, "userId": user_id, "organizationId": org_id, "employeeCode": emp_code, "firstName": first,
-            "lastName": last, "gender": "Other", "dob": "1990-01-01", "bloodGroup": "B+",
-            "personalEmail": f"{first.lower()}.{last.lower()}@gmail.com", "workEmail": clean, "phone": "+91 98450 11111",
-            "department": dept, "designation": desig, "joiningDate": "2023-01-01", "employmentType": "FULL_TIME",
-            "status": "ACTIVE", "shift": "Standard General (09:00 - 18:00)", "location": DEFAULT_WORK_LOCATION,
-            "annualSalary": 1500000,
-        }
-    return user
+    return None
 
 
 def find_employee_by_user_id(user_id: str) -> Optional[dict]:

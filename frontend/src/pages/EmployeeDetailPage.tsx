@@ -36,6 +36,12 @@ interface EmployeeDetailPageProps {
   onBack: () => void;
 }
 
+/** One address as display text, or "Not provided" when nothing is on file. */
+const formatAddress = (a?: { line?: string; city?: string; state?: string; postalCode?: string; country?: string }) => {
+  const parts = [a?.line, [a?.city, a?.state].filter(Boolean).join(', '), a?.postalCode, a?.country].filter(Boolean);
+  return parts.length ? parts.join(', ') : 'Not provided';
+};
+
 export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employeeId, onBack }) => {
   const { user } = useAuth();
   const [employee, setEmployee] = useState<Employee | null>(null);
@@ -248,23 +254,23 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Date of Birth</span>
-                <p className="text-xs font-bold text-slate-900 mt-1 font-mono">{employee.dob}</p>
+                <p className="text-xs font-bold text-slate-900 mt-1 font-mono">{employee.dob || 'Not provided'}</p>
               </div>
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Gender</span>
-                <p className="text-xs font-bold text-slate-900 mt-1">{employee.gender}</p>
+                <p className="text-xs font-bold text-slate-900 mt-1">{employee.gender || 'Not provided'}</p>
               </div>
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Blood Group</span>
-                <p className="text-xs font-bold text-slate-900 mt-1 font-mono">{employee.bloodGroup}</p>
+                <p className="text-xs font-bold text-slate-900 mt-1 font-mono">{employee.bloodGroup || 'Not provided'}</p>
               </div>
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Personal Email</span>
-                <p className="text-xs font-bold text-slate-900 mt-1">{employee.personalEmail}</p>
+                <p className="text-xs font-bold text-slate-900 mt-1">{employee.personalEmail || 'Not provided'}</p>
               </div>
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Primary Contact</span>
-                <p className="text-xs font-bold text-slate-900 mt-1 font-mono">{employee.phone}</p>
+                <p className="text-xs font-bold text-slate-900 mt-1 font-mono">{employee.phone || 'Not provided'}</p>
               </div>
               <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Alternate Contact</span>
@@ -283,20 +289,13 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
               <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Current Residential Address</span>
                 <p className="text-xs font-medium text-slate-800 mt-1 leading-relaxed">
-                  {employee.currentAddress?.line || '205, Prestige Tech Park, Marathahalli-Sarjapur Outer Ring Road'}<br />
-                  {employee.currentAddress?.city || 'Bengaluru'}, {employee.currentAddress?.state || 'Karnataka'}{' '}
-                  {employee.currentAddress?.postalCode || '560103'}<br />
-                  {employee.currentAddress?.country || 'India'}
+                  {formatAddress(employee.currentAddress)}
                 </p>
               </div>
               <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
                 <span className="text-[10px] uppercase font-bold text-slate-400">Permanent Legal Address</span>
                 <p className="text-xs font-medium text-slate-800 mt-1 leading-relaxed">
-                  {employee.permanentAddress?.line || employee.currentAddress?.line || '205, Prestige Tech Park, Marathahalli-Sarjapur Outer Ring Road'}<br />
-                  {employee.permanentAddress?.city || employee.currentAddress?.city || 'Bengaluru'},{' '}
-                  {employee.permanentAddress?.state || employee.currentAddress?.state || 'Karnataka'}{' '}
-                  {employee.permanentAddress?.postalCode || employee.currentAddress?.postalCode || '560103'}<br />
-                  {employee.permanentAddress?.country || employee.currentAddress?.country || 'India'}
+                  {formatAddress(employee.permanentAddress || employee.currentAddress)}
                 </p>
               </div>
             </div>
@@ -310,19 +309,19 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
               <div>
                 <span className="text-[10px] text-slate-400 uppercase font-semibold">Contact Person</span>
                 <p className="text-xs font-bold text-slate-900 mt-0.5">
-                  {employee.emergencyContact?.name || 'Vikram Verma'}
+                  {employee.emergencyContact?.name || 'Not provided'}
                 </p>
               </div>
               <div>
                 <span className="text-[10px] text-slate-400 uppercase font-semibold">Relationship</span>
                 <p className="text-xs font-bold text-slate-900 mt-0.5">
-                  {employee.emergencyContact?.relationship || 'Spouse / Family'}
+                  {employee.emergencyContact?.relationship || '—'}
                 </p>
               </div>
               <div>
                 <span className="text-[10px] text-slate-400 uppercase font-semibold">Emergency Phone</span>
                 <p className="text-xs font-bold text-slate-900 mt-0.5 font-mono">
-                  {employee.emergencyContact?.phone || '+91 98452 99999'}
+                  {employee.emergencyContact?.phone || '—'}
                 </p>
               </div>
             </div>

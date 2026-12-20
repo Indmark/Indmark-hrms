@@ -143,10 +143,16 @@ async def complete_setup(user: dict = AdminUser):
 
 @router.post("/organization/contact-manager")
 async def contact_manager(body: dict = Depends(json_body), user: dict = CurrentUser):
-    manager_email, manager_name = body.get("managerEmail"), body.get("managerName")
     message = s(body.get("message"))
-    if not manager_email or not message:
-        raise ApiError(400, "Manager email and message are required.")
+    manager = store.employees.get(s(body.get("managerEmployeeId")))
+    if not manager:
+        raise ApiError(404, "Manager not found.")
+    manager_email = manager.get("workEmail") or manager.get("personalEmail")
+    manager_name = full_name(manager)
+    if not manager_email:
+        raise ApiError(400, f"{manager_name} has no email address on file.")
+    if not message:
+        raise ApiError(400, "Message is required.")
     sender = f"{user.get('firstName')} {user.get('lastName')}"
     to_name = manager_name or "Manager"
     try:

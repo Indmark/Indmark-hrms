@@ -5,6 +5,9 @@ import { onboardingQueueService } from '../services/onboardingQueueService';
 import { documentService } from '../services/documentService';
 import { modulesService } from '../services/modulesService';
 import { employeeService } from '../services/employeeService';
+import { attendanceService } from '../services/attendanceService';
+import { AttendanceRecord } from '../types/attendance';
+import { LeaveBalance } from '../types/modules';
 
 import { Role } from '../types/auth';
 
@@ -47,10 +50,31 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
 
   const role: Role = user?.role || 'EMPLOYEE';
 
-  // Real-time Employee Attendance state with dynamic overtime computation!
-  const [isCheckedIn, setIsCheckedIn] = useState(true);
-  const [checkInTime, setCheckInTime] = useState('08:45 AM');
-  const [workedMinutes, setWorkedMinutes] = useState(570); // 9h 30m
+  // Today's own attendance, leave balance and assets (employee view)
+  const todayKey = new Date().toISOString().split('T')[0];
+  const [todayRecord, setTodayRecord] = useState<AttendanceRecord | null>(null);
+  const [leaveBalance, setLeaveBalance] = useState<LeaveBalance | null>(null);
+  const [assetCount, setAssetCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (role !== 'EMPLOYEE') return;
+    let cancelled = false;
+    attendanceService
+      .getAttendance({ date: todayKey })
+      .then((res) => !cancelled && setTodayRecord(res.records[0] || null))
+      .catch(() => {});
+    modulesService
+      .getLeaveBalance()
+      .then((res) => !cancelled && setLeaveBalance(res.balance))
+      .catch(() => {});
+    modulesService
+      .getAssets()
+      .then((res) => !cancelled && setAssetCount(res.assets.length))
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [role, todayKey]);
 
   // Upcoming Holiday state dynamically populated from company holiday schedule
   const [upcomingHoliday, setUpcomingHoliday] = useState<{
@@ -58,12 +82,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
     date: string;
     dayOfWeek?: string;
     type?: string;
-  }>({
-    name: 'Dussehra (Vijayadashami / Dasara)',
-    date: '2026-10-20',
-    dayOfWeek: 'Tuesday',
-    type: 'MANDATORY',
-  });
+  } | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -72,10 +91,8 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
       .then((res) => {
         if (cancelled || !res.holidays || res.holidays.length === 0) return;
         const today = new Date().toISOString().split('T')[0];
-        const next = res.holidays.find((h) => h.date >= today) || res.holidays[0];
-        if (next) {
-          setUpcomingHoliday(next);
-        }
+        const next = res.holidays.find((h) => h.date >= today);
+        setUpcomingHoliday(next || null);
       })
       .catch(() => {});
     return () => {
@@ -86,12 +103,15 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
   // Live HR Operational Queue state
   const [operationalQueue, setOperationalQueue] = useState<OperationalQueueItem[]>([]);
   const [queueFilter, setQueueFilter] = useState<'ALL' | 'ONBOARDING' | 'DOCUMENTS' | 'LEAVE' | 'EXPENSES'>('ALL');
-  const [hrStats, setHrStats] = useState({
-    headcount: 148,
-    pendingOnboarding: 1,
-    pendingDocuments: 2,
-    pendingLeaves: 3,
-  });
+  const [hrStats, setHrStats] = useState<{
+    headcount: number;
+    active: number;
+    probation: number;
+    presentToday: number;
+    onLeaveToday: number;
+    pendingLeaves: number;
+    pendingExpenses: number;
+  } | null>(null);
   const [isQueueLoading, setIsQueueLoading] = useState(false);
 
   // Statutory Gratuity state (Payment of Gratuity Act, 1972)
@@ -113,9 +133,9 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
     approachingCount: number;
     roster: GratuityRosterItem[];
   }>({
-    totalLiability: 1074518,
-    vestedCount: 4,
-    approachingCount: 1,
+    totalLiability: 0,
+    vestedCount: 0,
+    approachingCount: 0,
     roster: [],
   });
 
@@ -131,12 +151,14 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
     const loadHRData = async () => {
       setIsQueueLoading(true);
       try {
-        const [onbRes, docRes, leaveRes, expRes, empRes] = await Promise.allSettled([
+        const [onbRes, docRes, leaveRes, expRes, empRes, attRes, approvedRes] = await Promise.allSettled([
           onboardingQueueService.getQueue(),
           documentService.getDocuments({ status: 'PENDING' }),
           modulesService.getLeaveRequests({ status: 'PENDING' }),
           modulesService.getExpenses({ status: 'PENDING' }),
           employeeService.getEmployees(),
+          attendanceService.getAttendance({ date: todayKey }),
+          modulesService.getLeaveRequests({ status: 'APPROVED' }),
         ]);
 
         const items: OperationalQueueItem[] = [];
@@ -220,7 +242,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
         // 5. Statutory Gratuity Computation
         if (empRes.status === 'fulfilled' && empRes.value.employees) {
           const emps = empRes.value.employees;
-          const now = new Date('2026-10-09');
+          const now = new Date();
           let liability = 0;
           let vested = 0;
           let approaching = 0;
@@ -231,7 +253,8 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
             const jd = new Date(emp.joiningDate);
             const diffYears = (now.getTime() - jd.getTime()) / (1000 * 60 * 60 * 24 * 365.25);
             const completedYears = Math.floor(diffYears);
-            const monthlyBasic = Math.round(((Number(emp.annualSalary) || 1200000) * 0.5) / 12);
+            // Last drawn Basic + DA: 40/95 of monthly gross on the Indmark salary slip. No salary on file = nothing accrued.
+            const monthlyBasic = Math.round(((Number(emp.annualSalary) || 0) / 12) * (40 / 95));
             // Gratuity statutory formula: (Basic * 15 / 26) * completedYears, capped at 20L
             const gratuity = Math.round((monthlyBasic * 15 / 26) * completedYears);
             const capped = Math.min(gratuity, 2000000);
@@ -269,16 +292,19 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
 
         if (!cancelled) {
           setOperationalQueue(items);
+          const emps = empRes.status === 'fulfilled' ? empRes.value.employees || [] : [];
+          const todays = attRes.status === 'fulfilled' ? attRes.value.records : [];
+          const approved = approvedRes.status === 'fulfilled' ? approvedRes.value.requests || [] : [];
           setHrStats({
-            headcount: 148,
-            pendingOnboarding:
-              onbRes.status === 'fulfilled'
-                ? onbRes.value.stats?.submitted ||
-                  onbRes.value.submissions?.filter((s) => s.status === 'SUBMITTED').length ||
-                  1
-                : 1,
-            pendingDocuments: docRes.status === 'fulfilled' ? docRes.value.documents?.length || 2 : 2,
-            pendingLeaves: leaveRes.status === 'fulfilled' ? leaveRes.value.requests?.length || 3 : 3,
+            headcount: emps.filter((e) => e.status !== 'TERMINATED').length,
+            active: emps.filter((e) => e.status === 'ACTIVE').length,
+            probation: emps.filter((e) => e.status === 'PROBATION').length,
+            presentToday: new Set(
+              todays.filter((r) => r.checkInTime && r.status !== 'ABSENT' && r.status !== 'ON_LEAVE').map((r) => r.employeeId)
+            ).size,
+            onLeaveToday: approved.filter((l) => l.startDate <= todayKey && l.endDate >= todayKey).length,
+            pendingLeaves: leaveRes.status === 'fulfilled' ? leaveRes.value.requests?.length || 0 : 0,
+            pendingExpenses: expRes.status === 'fulfilled' ? expRes.value.claims?.length || 0 : 0,
           });
         }
       } catch (err) {
@@ -292,7 +318,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
     return () => {
       cancelled = true;
     };
-  }, [role]);
+  }, [role, todayKey]);
 
   const expectedMinutes = 480; // 8h
 
@@ -304,22 +330,17 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
 
   // Shift rule: 8h shift including break. Up to 10h = no extra pay.
   // Day shift: >10h = +0.5 day, >14h = +1 day (night shift pays +1 / +1.5 days).
-  const extraDayCredit =
-    workedMinutes <= 10 * 60 ? 0 : workedMinutes <= 14 * 60 ? 0.5 : 1;
-
-  const handleCheckInToggle = () => {
-    if (isCheckedIn) {
-      setIsCheckedIn(false);
-    } else {
-      setIsCheckedIn(true);
-      const nowStr = new Date().toLocaleTimeString([], {
-        hour: '2-digit',
-        minute: '2-digit',
-        second: '2-digit',
-      });
-      setCheckInTime(nowStr);
-    }
-  };
+  const workedMinutes = todayRecord
+    ? todayRecord.totalMinutesWorked ||
+      (todayRecord.checkInTime && !todayRecord.checkOutTime
+        ? Math.max(0, Math.round((Date.now() - new Date(todayRecord.checkInTime).getTime()) / 60000))
+        : 0)
+    : 0;
+  const extraDayCredit = todayRecord?.extraDayCredit ?? 0;
+  const isCheckedIn = !!todayRecord?.checkInTime && !todayRecord?.checkOutTime;
+  const punchTime = (iso?: string) =>
+    iso ? new Date(iso).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }) : '--:--';
+  const pct = (n: number, d: number) => (d > 0 ? `${((n / d) * 100).toFixed(1)}%` : '—');
 
   // Shared by the ADMIN and HR dashboards
   const operationalQueueCard = (
@@ -572,11 +593,11 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 <span className="text-xs font-semibold">Total Employees</span>
                 <Users className="w-4 h-4 text-slate-400" />
               </div>
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">148</p>
+              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">{hrStats ? hrStats.headcount : '—'}</p>
               <div className="flex items-center gap-1.5 mt-2 text-[11px] text-emerald-600 font-medium">
-                <span>142 Active</span>
+                <span>{hrStats?.active ?? 0} Active</span>
                 <span className="text-slate-300">·</span>
-                <span>6 Probation</span>
+                <span>{hrStats?.probation ?? 0} Probation</span>
               </div>
             </div>
 
@@ -588,11 +609,13 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 <span className="text-xs font-semibold">Today's Attendance</span>
                 <Clock className="w-4 h-4 text-slate-400" />
               </div>
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">94.2%</p>
+              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
+                {hrStats ? pct(hrStats.presentToday, hrStats.active + hrStats.probation) : '—'}
+              </p>
               <div className="flex items-center gap-1.5 mt-2 text-[11px] text-slate-500 font-medium">
-                <span>134 Present</span>
+                <span>{hrStats?.presentToday ?? 0} Present</span>
                 <span className="text-slate-300">·</span>
-                <span>8 On Leave</span>
+                <span>{hrStats?.onLeaveToday ?? 0} On Leave</span>
               </div>
             </div>
 
@@ -604,11 +627,13 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 <span className="text-xs font-semibold">Pending Approvals</span>
                 <CalendarCheck className="w-4 h-4 text-amber-500" />
               </div>
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">11</p>
+              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
+                {hrStats ? hrStats.pendingLeaves + hrStats.pendingExpenses : '—'}
+              </p>
               <div className="flex items-center gap-1.5 mt-2 text-[11px] text-amber-600 font-medium">
-                <span>7 Leaves</span>
+                <span>{hrStats?.pendingLeaves ?? 0} Leaves</span>
                 <span className="text-slate-300">·</span>
-                <span>4 Expenses</span>
+                <span>{hrStats?.pendingExpenses ?? 0} Expenses</span>
               </div>
             </div>
 
@@ -656,293 +681,6 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
       )}
 
       {/* ============================================================ */}
-      {/* 2. HR SPECIALIST DASHBOARD */}
-      {/* ============================================================ */}
-
-      {role === 'HR' && (
-        <div className="space-y-6">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            <div
-              onClick={() => onNavigateTab('employees')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-slate-400 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Active Headcount
-                </span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                {hrStats.headcount}
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Across 5 departments
-              </p>
-            </div>
-
-            <div
-              onClick={() => onNavigateTab('onboarding')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-indigo-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Pending Onboarding
-                </span>
-
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-indigo-600 mt-2 font-mono tabular-nums">
-                {hrStats.pendingOnboarding}
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Requires HR audit & approval
-              </p>
-            </div>
-
-            <div
-              onClick={() => onNavigateTab('documents')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-amber-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Pending Document Verification
-                </span>
-
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-amber-600 mt-2 font-mono tabular-nums">
-                {hrStats.pendingDocuments}
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Requires HR review & stamp
-              </p>
-            </div>
-
-            <div
-              onClick={() => onNavigateTab('leave')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-blue-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Pending Leave Approvals
-                </span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                {hrStats.pendingLeaves}
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Casual, Sick & Maternity leave
-              </p>
-            </div>
-
-            {/* Gratuity KPI Card for HR */}
-            <div
-              onClick={() => setShowGratuityModal(true)}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-amber-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Gratuity Provision
-                </span>
-                <Award className="w-3.5 h-3.5 text-amber-500" />
-              </div>
-
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                ₹{(gratuityData.totalLiability / 100000).toFixed(2)}L
-              </p>
-
-              <p className="text-[11px] text-amber-700 font-medium mt-2">
-                {gratuityData.vestedCount} Vested · {gratuityData.approachingCount} Near 5y
-              </p>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            {operationalQueueCard}
-            {renderGratuityCard()}
-          </div>
-        </div>
-      )}
-
-      {/* ============================================================ */}
-      {/* 3. MANAGER DASHBOARD */}
-      {/* ============================================================ */}
-
-      {role === 'MANAGER' && (
-        <div className="space-y-6">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            <div
-              onClick={() => onNavigateTab('employees')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-slate-400 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  My Team Members
-                </span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                6
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Platform Engineering Team
-              </p>
-            </div>
-
-            <div
-              onClick={() => onNavigateTab('attendance')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-emerald-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Team Attendance Today
-                </span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-emerald-600 mt-2 font-mono tabular-nums">
-                100%
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                6 Present on site / remote
-              </p>
-            </div>
-
-            <div
-              onClick={() => onNavigateTab('leave')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-amber-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Pending Leave Requests
-                </span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-amber-600 mt-2 font-mono tabular-nums">
-                2
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Direct reports awaiting approval
-              </p>
-            </div>
-
-            <div
-              onClick={() => onNavigateTab('attendance')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-indigo-300 hover:shadow-sm transition"
-            >
-              <div className="flex items-center justify-between">
-                <span className="text-xs font-semibold text-slate-500">
-                  Team Extra Pay This Week
-                </span>
-                <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
-              </div>
-
-              <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                8h 45m
-              </p>
-
-              <p className="text-[11px] text-slate-500 mt-2">
-                Calculated from shifts
-              </p>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-xs">
-              <div className="flex items-center justify-between mb-3">
-                <h3 className="text-sm font-bold text-slate-900">
-                  Direct Team Roster
-                </h3>
-                <button
-                  onClick={() => onNavigateTab('employees')}
-                  className="text-xs text-indigo-600 hover:text-indigo-800 font-semibold cursor-pointer"
-                >
-                  View Directory →
-                </button>
-              </div>
-
-              <div className="space-y-2">
-                {[
-                  {
-                    name: 'Rohan Verma',
-                    role: 'Senior Frontend Engineer',
-                    status: 'Checked In (08:45 AM)',
-                    overtime: 'None today',
-                  },
-                  {
-                    name: 'Sneha Patel',
-                    role: 'Product Designer',
-                    status: 'Onboarding in progress',
-                    overtime: 'None',
-                  },
-                  {
-                    name: 'Vikramaditya Rao',
-                    role: 'DevOps Specialist',
-                    status: 'Checked In (09:02 AM)',
-                    overtime: 'None today',
-                  },
-                ].map((member, i) => (
-                  <div
-                    key={i}
-                    onClick={() => onNavigateTab('attendance')}
-                    className="p-3 bg-slate-50 rounded-lg border border-slate-200 flex items-center justify-between text-xs cursor-pointer hover:bg-slate-100/80 transition"
-                  >
-                    <div>
-                      <p className="font-bold text-slate-900">{member.name}</p>
-                      <p className="text-slate-500 text-[11px]">
-                        {member.role}
-                      </p>
-                    </div>
-
-                    <div className="text-right">
-                      <span className="font-medium text-emerald-700 bg-emerald-100/60 px-2 py-0.5 rounded text-[11px]">
-                        {member.status}
-                      </span>
-
-                      <p className="text-[10px] text-slate-400 font-mono mt-1">
-                        Extra pay: {member.overtime}
-                      </p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="bg-white rounded-xl border border-slate-200 p-6 shadow-xs">
-              <h3 className="text-sm font-bold text-slate-900 mb-3">
-                Manager Scope & Data Isolation
-              </h3>
-
-              <div className="p-4 bg-emerald-50/60 rounded-xl border border-emerald-200/80 space-y-2">
-                <p className="text-xs font-bold text-emerald-900">
-                  Strict Team Isolation (Rule 3)
-                </p>
-
-                <p className="text-xs text-emerald-700 font-medium">
-                  Organizational payroll, unassigned employees, and
-                  administrative policies remain restricted.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* ============================================================ */}
       {/* 4. EMPLOYEE DASHBOARD */}
       {/* ============================================================ */}
 
@@ -961,7 +699,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 </h3>
 
                 <p className="text-xs text-slate-500">
-                  Expected shift: 09:00 AM - 06:00 PM (8h working + 1h lunch)
+                  Shift: {todayRecord?.shiftName || user?.employee?.shift || 'Not assigned'}
                 </p>
               </div>
 
@@ -975,7 +713,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 </button>
 
                 <button
-                  onClick={handleCheckInToggle}
+                  onClick={() => onNavigateTab('attendance')}
                   className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-bold transition-colors cursor-pointer ${
                     isCheckedIn
                       ? 'bg-rose-600 hover:bg-rose-700 text-white'
@@ -1003,13 +741,13 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                   Status
                 </span>
 
-                <p className="text-sm font-bold text-emerald-700 mt-1 flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full bg-emerald-500" />
-                  {isCheckedIn ? 'Checked In' : 'Checked Out'}
+                <p className={`text-sm font-bold mt-1 flex items-center gap-1.5 ${isCheckedIn ? 'text-emerald-700' : 'text-slate-600'}`}>
+                  <span className={`w-2 h-2 rounded-full ${isCheckedIn ? 'bg-emerald-500' : 'bg-slate-400'}`} />
+                  {isCheckedIn ? 'Checked In' : todayRecord?.checkOutTime ? 'Checked Out' : 'Not Checked In'}
                 </p>
 
                 <p className="text-[11px] text-slate-400 mt-0.5">
-                  Punch: {checkInTime}
+                  In: {punchTime(todayRecord?.checkInTime)} · Out: {punchTime(todayRecord?.checkOutTime)}
                 </p>
               </div>
 
@@ -1019,7 +757,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 </span>
 
                 <p className="text-sm font-bold text-slate-900 mt-1 font-mono">
-                  8h 00m
+                  {calculateHours(Math.round((todayRecord?.shiftExpectedHours || expectedMinutes / 60) * 60))}
                 </p>
 
                 <p className="text-[11px] text-slate-400 mt-0.5">
@@ -1071,15 +809,17 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
               </div>
 
               <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                18.5 Days
+                {leaveBalance
+                  ? `${leaveBalance.casual.remaining + leaveBalance.sick.remaining + leaveBalance.earned.remaining} Days`
+                  : '—'}
               </p>
 
               <div className="flex items-center gap-1.5 mt-2 text-[11px] text-slate-500">
-                <span>8 Casual</span>
+                <span>{leaveBalance?.casual.remaining ?? 0} Casual</span>
                 <span className="text-slate-300">·</span>
-                <span>6 Sick</span>
+                <span>{leaveBalance?.sick.remaining ?? 0} Sick</span>
                 <span className="text-slate-300">·</span>
-                <span>4.5 Earned</span>
+                <span>{leaveBalance?.earned.remaining ?? 0} Earned</span>
               </div>
             </div>
 
@@ -1095,7 +835,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
               </div>
 
               <p className="text-2xl font-black text-slate-900 mt-2 font-mono tabular-nums">
-                Allocated
+                {assetCount === null ? '—' : `${assetCount} Item${assetCount === 1 ? '' : 's'}`}
               </p>
 
               <div className="flex items-center gap-1.5 mt-2 text-[11px] text-indigo-600 font-semibold">
@@ -1114,18 +854,20 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
                 <ArrowUpRight className="w-3.5 h-3.5 text-slate-400" />
               </div>
 
-              <p className="text-lg font-bold text-slate-900 mt-2 truncate" title={upcomingHoliday.name}>
-                {upcomingHoliday.name}
+              <p className="text-lg font-bold text-slate-900 mt-2 truncate" title={upcomingHoliday?.name}>
+                {upcomingHoliday?.name || 'None scheduled'}
               </p>
 
-              <div className="flex items-center gap-1.5 mt-2 text-[11px] text-slate-500">
-                <span>
-                  {upcomingHoliday.dayOfWeek ? `${upcomingHoliday.dayOfWeek}, ` : ''}
-                  {new Date(upcomingHoliday.date + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
-                  {' · '}
-                  {upcomingHoliday.type === 'MANDATORY' ? 'Mandatory' : 'Restricted'}
-                </span>
-              </div>
+              {upcomingHoliday && (
+                <div className="flex items-center gap-1.5 mt-2 text-[11px] text-slate-500">
+                  <span>
+                    {upcomingHoliday.dayOfWeek ? `${upcomingHoliday.dayOfWeek}, ` : ''}
+                    {new Date(upcomingHoliday.date + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+                    {' · '}
+                    {upcomingHoliday.type === 'MANDATORY' ? 'Mandatory' : 'Restricted'}
+                  </span>
+                </div>
+              )}
             </div>
           </div>
         </div>

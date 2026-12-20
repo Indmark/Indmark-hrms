@@ -1,8 +1,7 @@
-from fastapi import APIRouter, Depends, Request
+from fastapi import APIRouter, Depends
 from fastapi.responses import JSONResponse
 
 from app.api.deps import invite_rate_limit, json_body, s
-from app.core.config import settings
 from app.core.errors import ApiError
 from app.core.rbac import role_permissions
 from app.core.security import create_token, get_current_user, hash_password, verify_password
@@ -46,11 +45,6 @@ async def login(body: dict = Depends(json_body)):
 
     user = core.find_user_by_email(email)
     valid = verify_password(password, user.get("passwordHash", "")) if user else False
-    if not valid and user:
-        demo = core.demo_password(email)
-        if demo and password == demo:
-            user["passwordHash"] = hash_password(password)
-            valid = True
 
     if user and user.get("passwordPending"):
         raise ApiError(403, "Your account is not activated yet. Please use the setup link sent to your email, or ask HR to resend it.")
@@ -173,16 +167,3 @@ async def register_company(body: dict = Depends(json_body)):
 @router.get("/me")
 async def me(user: dict = Depends(get_current_user)):
     return {"user": session_user(user)}
-
-
-@router.post("/switch-role")
-async def switch_role(body: dict = Depends(json_body)):
-    """Demo helper: sign in as the demo admin or employee. Not available in production."""
-    if settings.is_production:
-        raise ApiError(404, "Not found.")
-    target = body.get("targetRole")
-    email = {"ADMIN": "admin@indmarkgroup.com", "EMPLOYEE": "employee@anusyuti.com"}.get(target, "admin@indmarkgroup.com")
-    user = core.find_user_by_email(email)
-    if not user:
-        raise ApiError(404, f"Demo user for role {target} not found.")
-    return token_response(user)

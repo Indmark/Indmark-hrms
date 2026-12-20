@@ -82,9 +82,9 @@ export const RecruitmentPage: React.FC = () => {
     time: '10:00',
     durationMinutes: 45,
     mode: 'VIDEO' as 'IN_PERSON' | 'VIDEO' | 'PHONE',
-    locationOrLink: 'https://meet.google.com/anusyuti-hr-interview',
-    interviewer: 'Aditya Kapoor (HR Lead)',
-    notes: 'Please review portfolio and resume before the call.',
+    locationOrLink: '',
+    interviewer: '',
+    notes: '',
   });
 
   // Offer modal state
@@ -286,9 +286,9 @@ export const RecruitmentPage: React.FC = () => {
       time: '10:00',
       durationMinutes: 45,
       mode: 'VIDEO',
-      locationOrLink: 'https://meet.google.com/anusyuti-hr-interview',
+      locationOrLink: '',
       interviewer: user ? `${user.firstName} ${user.lastName}` : 'HR Team',
-      notes: 'Please review portfolio and resume before the call.',
+      notes: '',
     });
   };
 

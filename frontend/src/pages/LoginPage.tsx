@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
-import { Role } from '../types/auth';
-import { ShieldCheck, UserCheck, KeyRound, Sparkles, Building2 } from 'lucide-react';
+import { Building2 } from 'lucide-react';
 import { AnusyutiLogo } from '../components/common/anusyuti_logo';
 
 interface LoginPageProps {
@@ -12,8 +11,8 @@ interface LoginPageProps {
 
 export const LoginPage: React.FC<LoginPageProps> = ({ onSuccess, onNavigateToSignup, onNavigateToRegisterCompany }) => {
   const { login } = useAuth();
-  const [email, setEmail] = useState('admin@indmarkgroup.com');
-  const [password, setPassword] = useState('Admin@12345');
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
   const [loading, setLoading] = useState(false);
 
@@ -31,33 +30,6 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onSuccess, onNavigateToSig
       setLoading(false);
     }
   };
-
-  const quickLogins = [
-    {
-      role: 'ADMIN' as Role,
-      title: 'Administrator',
-      email: 'admin@indmarkgroup.com',
-      pass: 'Admin@12345',
-      desc: 'Complete organization authority, policies & settings',
-      color: 'border-purple-200 hover:border-purple-400 bg-purple-50/50',
-    },
-    {
-      role: 'EMPLOYEE' as Role,
-      title: 'Employee',
-      email: 'employee@anusyuti.com',
-      pass: 'Employee@12345',
-      desc: 'Self-service attendance, check-in, leave & claims',
-      color: 'border-slate-200 hover:border-slate-400 bg-slate-50',
-    },
-    {
-      role: 'EMPLOYEE' as Role,
-      title: 'New Hire (Incomplete)',
-      email: 'newhire@anusyuti.com',
-      pass: 'NewHire@12345',
-      desc: 'Tests Rule 6: First login redirect to 9-step Onboarding',
-      color: 'border-amber-200 hover:border-amber-400 bg-amber-50/60',
-    },
-  ];
 
   return (
     <div className="min-h-screen bg-slate-100 flex flex-col justify-center py-12 sm:px-6 lg:px-8 font-sans">
@@ -121,39 +93,6 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onSuccess, onNavigateToSig
               </button>
             </div>
           </form>
-
-          {/* Quick Demo Role Selection */}
-          <div className="mt-8 pt-6 border-t border-slate-200">
-            <div className="flex items-center justify-between mb-3">
-              <p className="text-xs font-bold text-slate-700 uppercase tracking-wider flex items-center gap-1.5">
-                <UserCheck className="w-3.5 h-3.5 text-slate-500" />
-                Select Role to Test
-              </p>
-              <span className="text-[11px] text-slate-400 font-mono">RBAC Test Suite</span>
-            </div>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-              {quickLogins.map((item, idx) => (
-                <button
-                  key={idx}
-                  type="button"
-                  onClick={() => {
-                    setEmail(item.email);
-                    setPassword(item.pass);
-                  }}
-                  className={`p-2.5 text-left rounded-lg border transition-all cursor-pointer ${item.color} ${
-                    email === item.email ? 'ring-2 ring-slate-900 shadow-xs' : ''
-                  }`}
-                >
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-bold text-slate-900">{item.title}</span>
-                    <span className="text-[10px] font-mono text-slate-500">{item.role}</span>
-                  </div>
-                  <p className="text-[11px] text-slate-500 mt-0.5 line-clamp-1">{item.desc}</p>
-                </button>
-              ))}
-            </div>
-          </div>
 
           <div className="mt-6 text-center space-y-2">
             <div>

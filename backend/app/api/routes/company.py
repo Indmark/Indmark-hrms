@@ -5,7 +5,7 @@ import re
 from fastapi import APIRouter, Depends, File, Form, Request, UploadFile
 from fastapi.responses import JSONResponse
 
-from app.api.deps import actor_label, client_ip, json_body, notify, s
+from app.api.deps import actor_label, client_ip, json_body, s
 from app.core.config import settings
 from app.core.errors import ApiError
 from app.core.security import AdminUser, CurrentUser

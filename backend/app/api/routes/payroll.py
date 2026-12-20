@@ -8,7 +8,7 @@ from app.core.utils import full_name, js_round
 from app.db.store import store
 from app.repositories import modules
 from app.services.daily_wage import compute_wages
-from app.services.payslip import COMPONENTS, component_percentages, split_monthly_gross
+from app.services.payslip import component_percentages, split_monthly_gross
 from app.services.payslip_pdf import PayslipPdfData, build_payslip_pdf, ddmmyyyy, month_label
 from app.services.salary_structure import compute_salary_structure
 

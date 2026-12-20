@@ -55,9 +55,8 @@ export const OrganizationPage: React.FC = () => {
       const res = await request<{ success: boolean; message: string }>('/organization/contact-manager', {
         method: 'POST',
         body: JSON.stringify({
-          managerEmail: `${contactManagerModal.name.toLowerCase().replace(/\s+/g, '.')}@anusyuti.com`,
-          managerName: contactManagerModal.name,
-          subject: contactSubject || `Inquiry regarding Anusyuti HRMS`,
+          managerEmployeeId: contactManagerModal.employeeId,
+          subject: contactSubject || `Inquiry regarding Indmark HRMS`,
           message: contactMessage,
         }),
       });
@@ -206,7 +205,7 @@ export const OrganizationPage: React.FC = () => {
 
             {/* Sub-nodes */}
             {level === 0 ? (
-              /* Row 2: Direct reports of Root (Aditya, Arjun, Rajesh) */
+              /* Row 2: direct reports of the root */
               <div className="flex flex-row items-start justify-center gap-8 w-full pt-4 relative">
                 {node.reports.map((child, idx) => {
                   const isFirst = idx === 0;

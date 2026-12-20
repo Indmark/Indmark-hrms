@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import { request } from '../../services/api';
 import { Navbar } from './Navbar';
 import { Sidebar } from './Sidebar';
 import { ChatbotDrawer } from './ChatbotDrawer';
@@ -20,11 +21,21 @@ export const BaseLayout: React.FC<BaseLayoutProps> = ({
   const [isChatOpen, setIsChatOpen] = useState(false);
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
   const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  const [unreadCount, setUnreadCount] = useState(0);
+
+  // Unread badge on the bell: refreshed on load and whenever the drawer is closed.
+  useEffect(() => {
+    if (isNotificationsOpen) return;
+    request<{ notifications: { isRead?: boolean }[] }>('/notifications')
+      .then((res) => setUnreadCount(res.notifications.filter((n) => !n.isRead).length))
+      .catch(() => setUnreadCount(0));
+  }, [isNotificationsOpen]);
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col font-sans">
       <Navbar
         onOpenNotifications={() => setIsNotificationsOpen(true)}
+        unreadCount={unreadCount}
         currentSectionTitle={sectionTitle}
         isSidebarOpen={isSidebarOpen}
         onToggleSidebar={() => setIsSidebarOpen(!isSidebarOpen)}

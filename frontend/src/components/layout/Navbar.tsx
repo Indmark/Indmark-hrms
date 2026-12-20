@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useAuth } from '../../context/AuthContext';
 import { Role } from '../../types/auth';
-import { Bell, LogOut, ChevronDown, UserCheck } from 'lucide-react';
+import { Bell, LogOut, ChevronDown } from 'lucide-react';
 import { AnusyutiLogo } from '../common/anusyuti_logo';
 
 interface NavbarProps {
@@ -14,27 +14,13 @@ interface NavbarProps {
 
 export const Navbar: React.FC<NavbarProps> = ({
   onOpenNotifications,
-  unreadCount = 2,
-  currentSectionTitle = 'Anusyuti.',
+  unreadCount = 0,
+  currentSectionTitle = 'Indmark HRMS',
   isSidebarOpen,
   onToggleSidebar,
 }) => {
-  const { user, logout, switchRole } = useAuth();
+  const { user, logout } = useAuth();
   const [isProfileOpen, setIsProfileOpen] = useState(false);
-  const [isSwitching, setIsSwitching] = useState(false);
-
-  const handleRoleSwitch = async (role: Role) => {
-    setIsSwitching(true);
-    try {
-      await switchRole(role);
-      setIsProfileOpen(false);
-    } catch (err) {
-      console.error('Failed to switch role', err);
-    } finally {
-      setIsSwitching(false);
-    }
-  };
-
   const getRoleBadgeStyle = (role: Role) => {
     switch (role) {
       case 'ADMIN':
@@ -63,33 +49,6 @@ export const Navbar: React.FC<NavbarProps> = ({
         <span className="text-xs font-medium text-slate-200 hidden sm:block">
           {currentSectionTitle}
         </span>
-      </div>
-
-      {/* Zone 2: Center (Role Testing Switcher Banner) */}
-      <div className="hidden md:flex items-center gap-1 p-1 bg-[#012a52] rounded-xl text-xs border border-[#039583]/50 shadow-inner">
-        <div className="px-2.5 text-slate-300 font-semibold flex items-center gap-1.5 uppercase tracking-wider text-[10px]">
-          <UserCheck className="w-3.5 h-3.5 text-[#039583]" />
-          Active Role:
-        </div>
-        {(['ADMIN', 'EMPLOYEE'] as Role[]).map((r) => (
-          <button
-            key={r}
-            onClick={() => handleRoleSwitch(r)}
-            disabled={isSwitching}
-            className={`px-3.5 py-1.5 font-bold rounded-lg transition-all cursor-pointer flex items-center gap-2 ${
-              user?.role === r
-                ? 'bg-[#039583] text-white shadow-sm ring-1 ring-white/30 scale-[1.02]'
-                : 'text-slate-300 hover:text-white hover:bg-white/10'
-            }`}
-          >
-            <span
-              className={`w-2 h-2 rounded-full transition-all ${
-                user?.role === r ? 'bg-white ring-2 ring-white/40' : 'bg-slate-400'
-              }`}
-            />
-            {r === 'ADMIN' ? 'Administrator' : 'Employee'}
-          </button>
-        ))}
       </div>
 
       {/* Zone 3: Actions (Notifications, Profile) */}
@@ -147,32 +106,6 @@ export const Navbar: React.FC<NavbarProps> = ({
                   <span className="text-[11px] text-slate-600 truncate">
                     {user?.employee?.department || 'Operations'}
                   </span>
-                </div>
-              </div>
-
-              <div className="px-4 py-3 border-b border-slate-100">
-                <p className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
-                  Switch Active Role (Testing)
-                </p>
-                <div className="grid grid-cols-2 gap-2">
-                  {(['ADMIN', 'EMPLOYEE'] as Role[]).map((r) => (
-                    <button
-                      key={r}
-                      onClick={() => handleRoleSwitch(r)}
-                      className={`text-xs py-2 px-3 rounded-xl font-bold text-left transition-all cursor-pointer flex items-center justify-between border ${
-                        user?.role === r
-                          ? 'bg-[#023b77] text-white border-[#023b77] shadow-sm'
-                          : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
-                      }`}
-                    >
-                      <span className="truncate">{r === 'ADMIN' ? 'Admin' : 'Employee'}</span>
-                      <span
-                        className={`w-2 h-2 rounded-full shrink-0 ${
-                          user?.role === r ? 'bg-[#039583] ring-2 ring-white' : 'bg-slate-300'
-                        }`}
-                      />
-                    </button>
-                  ))}
                 </div>
               </div>
 
