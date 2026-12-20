@@ -1,4 +1,4 @@
-"""Application settings, read from environment variables / backend/.env."""
+"""Application settings, read from environment variables and the shared .env at the repository root."""
 from functools import cached_property
 from pathlib import Path
 from typing import List
@@ -16,7 +16,7 @@ DEV_JWT_SECRET = "zenith-hrms-enterprise-jwt-super-secret-key-2026"
 
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(
-        env_file=(REPO_ROOT / ".env", BACKEND_DIR / ".env"),
+        env_file=REPO_ROOT / ".env",
         env_file_encoding="utf-8",
         case_sensitive=True,
         extra="ignore",
@@ -37,6 +37,11 @@ class Settings(BaseSettings):
     MONGODB_DB_NAME: str = "zenith_hrms"
     DATA_DIR: Path = BACKEND_DIR / "data"
     UPLOADS_DIR: Path = BACKEND_DIR / "uploads"
+
+    # Set by Vercel. There the code runs as a serverless function: the disk is read-only apart from /tmp
+    # and is wiped between cold starts, so MongoDB holds the data and the uploaded files.
+    VERCEL: str = ""
+    VERCEL_PROJECT_PRODUCTION_URL: str = ""
 
     # Browser origins allowed to call the API (comma-separated)
     CORS_ORIGINS: str = "http://localhost:3000,http://localhost:5173"
@@ -73,6 +78,22 @@ class Settings(BaseSettings):
     @property
     def data_file(self) -> Path:
         return self.DATA_DIR / "hrms_store.json"
+
+    @property
+    def serverless(self) -> bool:
+        return bool(self.VERCEL)
+
+    @model_validator(mode="after")
+    def _serverless_paths(self) -> "Settings":
+        if self.serverless:
+            tmp = Path("/tmp/indmark")
+            if "DATA_DIR" not in self.model_fields_set:
+                self.DATA_DIR = tmp / "data"
+            if "UPLOADS_DIR" not in self.model_fields_set:
+                self.UPLOADS_DIR = tmp / "uploads"
+            if not self.APP_URL and self.VERCEL_PROJECT_PRODUCTION_URL:
+                self.APP_URL = f"https://{self.VERCEL_PROJECT_PRODUCTION_URL}"
+        return self
 
     @model_validator(mode="after")
     def _refuse_insecure_production(self) -> "Settings":

@@ -13,9 +13,16 @@ Indmark-hrms/
 │   │       └── data/           imported masters: shift roster, weekly offs, attendance register
 │   ├── data/hrms_store.json    the data file
 │   └── requirements.txt
-└── frontend/           React 19 + Tailwind 4 (Vite)
-    └── src/            pages, components, services (API client), types
+├── frontend/           React 19 + Tailwind 4 (Vite)
+│   └── src/            pages, components, services (API client), types
+├── .env                shared settings for both (not committed)
+└── .env.example        template for .env
 ```
+
+## Settings
+
+One `.env` file at the repository root serves both apps. Copy `.env.example` to `.env` and fill it in.
+The backend reads all of it. Vite only passes `VITE_*` values to browser code, so keys and secrets stay on the server.
 
 ## Run locally
 
@@ -26,7 +33,6 @@ cd backend
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-copy .env.example .env      # optional in development
 uvicorn app.main:app --reload --port 8000
 ```
 
@@ -40,7 +46,26 @@ npm install        # or: bun install
 npm run dev
 ```
 
-Open http://localhost:3000. Set `VITE_BACKEND_URL` in `frontend/.env` if the backend runs elsewhere.
+Open http://localhost:3000. Set `VITE_BACKEND_URL` in `.env` if the backend runs elsewhere.
+
+## Deploy on Vercel
+
+One Vercel project hosts both apps (`vercel.json`):
+
+- the React build from `frontend/` is the website;
+- `/api/*` and `/uploads/*` go to `api/index.py`, which runs the FastAPI backend as a serverless function.
+
+In the Vercel project settings, keep **Root Directory** empty (the repository root); the framework preset can stay "Other".
+Under **Environment Variables** set at least:
+
+| Variable | Value |
+|---|---|
+| `MONGODB_URI` | MongoDB Atlas connection string. **Required**: a Vercel function's disk is wiped, so without it every change is lost. In Atlas, allow access from anywhere (0.0.0.0/0). |
+| `APP_ENV` | `production` |
+| `JWT_SECRET` | a random value of 32+ characters (`openssl rand -hex 32`) |
+| `APP_URL` | the site address, e.g. `https://indmark-hrms.vercel.app` (defaults to the Vercel production URL) |
+
+Plus the mail and `GEMINI_API_KEY` values if used. Vercel accepts uploads up to 4.5 MB per request.
 
 ## Data
 

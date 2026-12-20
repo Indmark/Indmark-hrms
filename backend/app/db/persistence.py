@@ -5,6 +5,8 @@ Saving and loading the in-memory store.
 - When MONGODB_URI is set, MongoDB is the source of truth: the first run copies the current
   data in, later runs load from it. Only documents that changed are written.
 - A save is scheduled shortly after every write request, plus every 15 seconds as a safety net.
+- Serverless (Vercel): several short-lived copies of the app run side by side. Each save bumps a
+  version number in MongoDB; a copy that sees a version it did not write reloads before answering.
 """
 import asyncio
 import json
@@ -12,7 +14,7 @@ import random
 import string
 from typing import Any, Dict, List, Optional, Tuple
 
-from app.core.config import settings
+from app.core.config import BACKEND_DIR, settings
 from app.db.store import COLLECTIONS, Collection, store
 
 try:  # optional dependency, only needed with MONGODB_URI
@@ -34,6 +36,29 @@ _client: Optional[Any] = None
 _db: Optional[Any] = None
 _lock = asyncio.Lock()
 _pending: Optional[asyncio.TimerHandle] = None
+_ready = False
+_ready_lock = asyncio.Lock()
+_version: Optional[int] = None  # MongoDB data version this copy holds (None = unknown, reload)
+
+VERSION_ID = "version"
+BUNDLED_DATA_FILE = BACKEND_DIR / "data" / "hrms_store.json"  # shipped with the code; seeds a fresh disk
+
+
+def _mongo_version() -> int:
+    doc = _db["_meta"].find_one({"_id": VERSION_ID})
+    return int(doc.get("v", 0)) if doc else 0
+
+
+def _bump_version() -> None:
+    """After saving: take the next version. If someone else saved in between, reload next time."""
+    global _version
+    from pymongo import ReturnDocument
+
+    doc = _db["_meta"].find_one_and_update(
+        {"_id": VERSION_ID}, {"$inc": {"v": 1}}, upsert=True, return_document=ReturnDocument.AFTER
+    )
+    new = int(doc["v"])
+    _version = new if _version is not None and new == _version + 1 else None
 
 
 def _to_body(key: str, value: dict) -> dict:
@@ -132,6 +157,8 @@ def _write(mongo_ops: Dict[str, list], file_data: Dict[str, list]) -> None:
                 for kind, key, body in ops
             ]
             _db[name].bulk_write(requests, ordered=False)
+        if mongo_ops:
+            _bump_version()
     try:
         settings.DATA_DIR.mkdir(parents=True, exist_ok=True)
         tmp = settings.data_file.with_suffix(".json.tmp")
@@ -192,6 +219,8 @@ def _apply_loaded(c: Collection, loaded: List[Tuple[str, dict, Optional[int]]]) 
 def load_from_file() -> bool:
     path = settings.data_file
     if not path.exists():
+        path = BUNDLED_DATA_FILE  # fresh disk (e.g. a new serverless instance): start from the shipped data
+    if not path.exists():
         return False
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
@@ -215,13 +244,16 @@ def _load_from_mongo() -> None:
 
 def connect(apply_migrations) -> None:
     """Loads saved data (file, then MongoDB if configured). Blocking; call at start-up."""
-    global _client, _db
+    global _client, _db, _version
     store.load_seed()
     load_from_file()
     apply_migrations()
 
     if not settings.MONGODB_URI:
-        print("[mongo] MONGODB_URI not set. Operating with local file persistence.")
+        if settings.serverless:
+            print("[mongo] WARNING: MONGODB_URI is not set. On Vercel, changes are lost when the instance stops.")
+        else:
+            print("[mongo] MONGODB_URI not set. Operating with local file persistence.")
         return
     if MongoClient is None:
         print("[mongo] pymongo is not installed. Operating with local file persistence.")
@@ -238,6 +270,7 @@ def connect(apply_migrations) -> None:
             _db["_meta"].update_one({"_id": "seeded"}, {"$set": {"at": now_iso()}}, upsert=True)
             print(f'[mongo] First run - data will be saved to MongoDB ("{settings.MONGODB_DB_NAME}").')
         else:
+            _version = _mongo_version()
             _load_from_mongo()
             apply_migrations()
             print(f'[mongo] Loaded existing data from MongoDB ("{settings.MONGODB_DB_NAME}").')
@@ -251,6 +284,45 @@ def connect(apply_migrations) -> None:
     except Exception as exc:
         print(f"[mongo] WARNING: Could not connect to MongoDB. Operating with local file persistence: {exc}")
         _client, _db = None, None
+
+
+async def ensure_ready(apply_migrations) -> None:
+    """Loads the data once per process: at start-up, or on the first request if start-up hooks did not run."""
+    global _ready
+    if _ready:
+        return
+    async with _ready_lock:
+        if _ready:
+            return
+        await asyncio.to_thread(connect, apply_migrations)
+        await sync_now()  # save start-up imports and fixes straight away
+        _ready = True
+
+
+def _reload_if_stale() -> bool:
+    global _version
+    current = _mongo_version()
+    if current == _version:
+        return False
+    _load_from_mongo()
+    _version = current
+    return True
+
+
+async def refresh_if_stale() -> None:
+    """Serverless: pick up changes that other instances saved to MongoDB since this one last looked."""
+    if _db is None:
+        return
+    async with _lock:
+        try:
+            if await asyncio.to_thread(_reload_if_stale):
+                print("[mongo] Reloaded data saved by another instance.")
+        except Exception as exc:
+            print(f"[mongo] version check failed: {exc!r}")
+
+
+def mongo_db() -> Optional[Any]:
+    return _db
 
 
 async def close() -> None:

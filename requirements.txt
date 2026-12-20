@@ -1,0 +1,2 @@
+# Python dependencies for the Vercel function (api/index.py). The list lives with the backend.
+-r backend/requirements.txt

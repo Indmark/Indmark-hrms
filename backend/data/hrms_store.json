@@ -401,6 +401,7 @@
     {
       "key": "usr_1791526873214_535",
       "value": {
+        "_id": "usr_1791526873214_535",
         "orgSetupCompleted": true,
         "orgSetupStep": 4,
         "email": "anvitak03@gmail.com",
@@ -413,7 +414,6 @@
         "onboardingCompleted": false,
         "onboardingStep": 1,
         "isActive": true,
-        "_id": "usr_1791526873214_535",
         "createdAt": "2026-10-09T06:21:13.214Z",
         "updatedAt": "2026-10-09T06:21:13.215Z",
         "employeeId": "emp_1791526873215_868"
@@ -1541,6 +1541,7 @@
     {
       "key": "emp_1791526873215_868",
       "value": {
+        "_id": "emp_1791526873215_868",
         "userId": "usr_1791526873214_535",
         "organizationId": "org_zenith_hq",
         "employeeCode": "ZEN-750",
@@ -1567,8 +1568,2221 @@
           "state": "CA",
           "country": "USA",
           "postalCode": "94105"
-        },
-        "_id": "emp_1791526873215_868"
+        }
+      }
+    },
+    {
+      "key": "emp_ind009",
+      "value": {
+        "_id": "emp_ind009",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND009",
+        "firstName": "Sudarshan",
+        "lastName": "Ghodekar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Operations",
+        "designation": "Plant Head",
+        "joiningDate": "2003-02-07",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Vitthal",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind010",
+      "value": {
+        "_id": "emp_ind010",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND010",
+        "firstName": "Vinayak",
+        "lastName": "Shekatkar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Design",
+        "designation": "Engineer",
+        "joiningDate": "2009-02-20",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Narayan",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind011",
+      "value": {
+        "_id": "emp_ind011",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND011",
+        "firstName": "Vishal",
+        "lastName": "Patil",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Sales",
+        "designation": "Sales Head",
+        "joiningDate": "2011-01-07",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Pravin",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind071",
+      "value": {
+        "_id": "emp_ind071",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND071",
+        "firstName": "Vishal",
+        "lastName": "Gupta",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Sales",
+        "designation": "Coordinator",
+        "joiningDate": "2022-04-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Kumar Ashok Kumar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind064",
+      "value": {
+        "_id": "emp_ind064",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND064",
+        "firstName": "Shilpa",
+        "lastName": "Shirnath",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Sales",
+        "designation": "Coordinator",
+        "joiningDate": "2024-04-21",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Rajendra",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind078",
+      "value": {
+        "_id": "emp_ind078",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND078",
+        "firstName": "Suraj",
+        "lastName": "Ingale",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Admin",
+        "designation": "Office Boy",
+        "joiningDate": "2024-08-17",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Bhimrao",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind081",
+      "value": {
+        "_id": "emp_ind081",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND081",
+        "firstName": "Nikhil",
+        "lastName": "Sharma",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Supervisor",
+        "joiningDate": "2024-09-16",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Ashok Kumar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind093",
+      "value": {
+        "_id": "emp_ind093",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND093",
+        "firstName": "Vishwajeet",
+        "lastName": "Wasnik",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Design",
+        "designation": "Engineer",
+        "joiningDate": "2024-01-12",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Pradeepkumar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind110",
+      "value": {
+        "_id": "emp_ind110",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND110",
+        "firstName": "Sachin",
+        "lastName": "Swami",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Stores",
+        "designation": "Billing Officer",
+        "joiningDate": "2025-01-05",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Basavraj",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind130",
+      "value": {
+        "_id": "emp_ind130",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND130",
+        "firstName": "Subhash",
+        "lastName": "Shinde",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Accounts",
+        "designation": "Accountant",
+        "joiningDate": "2025-08-04",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Prakash"
+      }
+    },
+    {
+      "key": "emp_ind151",
+      "value": {
+        "_id": "emp_ind151",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND151",
+        "firstName": "Abhishek",
+        "lastName": "Kumbhar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Accounts",
+        "designation": "Accountant",
+        "joiningDate": "2026-01-05",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Baliram",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind166",
+      "value": {
+        "_id": "emp_ind166",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND166",
+        "firstName": "Atul",
+        "lastName": "Rokde",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Admin",
+        "designation": "Driver",
+        "joiningDate": "2026-03-18",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Rajendra",
+        "weeklyOff": "Thursday"
+      }
+    },
+    {
+      "key": "emp_ind173",
+      "value": {
+        "_id": "emp_ind173",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND173",
+        "firstName": "Kavita",
+        "lastName": "Kivalekar",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Accounts",
+        "designation": "Accountant",
+        "joiningDate": "2026-05-20",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Anil",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind175",
+      "value": {
+        "_id": "emp_ind175",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND175",
+        "firstName": "Anagha",
+        "lastName": "Pawar",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "HR",
+        "designation": "Sr.Executive",
+        "joiningDate": "2026-05-25",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Sanjay",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind128",
+      "value": {
+        "_id": "emp_ind128",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND128",
+        "firstName": "Soham",
+        "lastName": "Dhumal",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Stores",
+        "designation": "Jr.Executive",
+        "joiningDate": "2025-08-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Balkrishna",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind180",
+      "value": {
+        "_id": "emp_ind180",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND180",
+        "firstName": "Pramod",
+        "lastName": "Sathe",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Operations",
+        "designation": "Operator",
+        "joiningDate": "2006-10-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Day Shift (08:00 - 18:30)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Popat",
+        "weeklyOff": "Sunday",
+        "wageType": "DAILY",
+        "dailyRate": 620.0
+      }
+    },
+    {
+      "key": "emp_ind181",
+      "value": {
+        "_id": "emp_ind181",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND181",
+        "firstName": "Vishambhar",
+        "lastName": "Dandotiya",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Operations",
+        "designation": "Operator",
+        "joiningDate": "2018-12-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "middleName": "Vidhyaram",
+        "weeklyOff": "Sunday",
+        "wageType": "DAILY",
+        "dailyRate": 920.0
+      }
+    },
+    {
+      "key": "emp_ind004",
+      "value": {
+        "_id": "emp_ind004",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND004",
+        "firstName": "Sudhakar",
+        "lastName": "Suryavanshi",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Head",
+        "joiningDate": "2016-02-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Vitthalrao",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind002",
+      "value": {
+        "_id": "emp_ind002",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND002",
+        "firstName": "Yogesh",
+        "lastName": "Bhosale",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Head",
+        "joiningDate": "2016-02-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Maruti",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind003",
+      "value": {
+        "_id": "emp_ind003",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND003",
+        "firstName": "Dipak",
+        "lastName": "Kure",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Head",
+        "joiningDate": "2020-03-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Dattatray",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind061",
+      "value": {
+        "_id": "emp_ind061",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND061",
+        "firstName": "Amol",
+        "lastName": "Bharmal",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Officer",
+        "joiningDate": "2024-05-24",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Laxman",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind060",
+      "value": {
+        "_id": "emp_ind060",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND060",
+        "firstName": "Dilip",
+        "lastName": "Patil",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Officer",
+        "joiningDate": "2024-05-21",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Shrikrishna",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind085",
+      "value": {
+        "_id": "emp_ind085",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND085",
+        "firstName": "Sanjay",
+        "lastName": "Parida",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Officer",
+        "joiningDate": "2024-10-18",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Kumar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind083",
+      "value": {
+        "_id": "emp_ind083",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND083",
+        "firstName": "Digvijay",
+        "lastName": "Rangari",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "QA & Operation",
+        "designation": "Head",
+        "joiningDate": "2024-10-11",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Sadashiv",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind059",
+      "value": {
+        "_id": "emp_ind059",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND059",
+        "firstName": "Yogesh",
+        "lastName": "Gorde",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Supervisor",
+        "joiningDate": "2025-04-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Damodar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind100",
+      "value": {
+        "_id": "emp_ind100",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND100",
+        "firstName": "Rahul",
+        "lastName": "Vaidye",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Supervisor",
+        "joiningDate": "2025-01-10",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Shankar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind076",
+      "value": {
+        "_id": "emp_ind076",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND076",
+        "firstName": "Nikhil",
+        "lastName": "Waghule",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Billing Officer",
+        "joiningDate": "2024-08-16",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Rajendra",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind020",
+      "value": {
+        "_id": "emp_ind020",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND020",
+        "firstName": "Suresh",
+        "lastName": "Nangare",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Billing & Store Head",
+        "joiningDate": "2018-06-02",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Subarao",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind134",
+      "value": {
+        "_id": "emp_ind134",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND134",
+        "firstName": "Baban",
+        "lastName": "Jadhav",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Admin",
+        "designation": "Housekeeper",
+        "joiningDate": "2022-02-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Devram",
+        "weeklyOff": "Friday"
+      }
+    },
+    {
+      "key": "emp_ind113",
+      "value": {
+        "_id": "emp_ind113",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND113",
+        "firstName": "Omkar",
+        "lastName": "Patalave",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Billing Officer",
+        "joiningDate": "2025-04-25",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Madhukar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind117",
+      "value": {
+        "_id": "emp_ind117",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND117",
+        "firstName": "Manoj",
+        "lastName": "Ladkat",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Officer",
+        "joiningDate": "2025-05-19",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Marutrao",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind112",
+      "value": {
+        "_id": "emp_ind112",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND112",
+        "firstName": "Rajjanlal",
+        "lastName": "Milan",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Supervisor",
+        "joiningDate": "2025-05-12",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Ram",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind119",
+      "value": {
+        "_id": "emp_ind119",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND119",
+        "firstName": "Giridas",
+        "lastName": "Bandgar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Admin",
+        "designation": "Driver",
+        "joiningDate": "2025-06-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Nagnath",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind120",
+      "value": {
+        "_id": "emp_ind120",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND120",
+        "firstName": "Nilesh",
+        "lastName": "Mishra",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Supervisor",
+        "joiningDate": "2025-06-02",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Kumar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind142",
+      "value": {
+        "_id": "emp_ind142",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND142",
+        "firstName": "Uttam",
+        "lastName": "Pradhan",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Supervisor",
+        "joiningDate": "2025-10-25",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Kumar Raju",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind001",
+      "value": {
+        "_id": "emp_ind001",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND001",
+        "firstName": "Santosh",
+        "lastName": "Waje",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Maintenance",
+        "designation": "Head",
+        "joiningDate": "2010-01-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Chintaman",
+        "weeklyOff": "Saturday"
+      }
+    },
+    {
+      "key": "emp_ind122",
+      "value": {
+        "_id": "emp_ind122",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND122",
+        "firstName": "Vaibhav",
+        "lastName": "Ghadge",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Maintenance",
+        "designation": "Maintenance Operator",
+        "joiningDate": "2025-06-26",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Arjun",
+        "weeklyOff": "Thursday"
+      }
+    },
+    {
+      "key": "emp_ind027",
+      "value": {
+        "_id": "emp_ind027",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND027",
+        "firstName": "Din",
+        "lastName": "Das",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Supervisor",
+        "joiningDate": "2026-07-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Bandu",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind062",
+      "value": {
+        "_id": "emp_ind062",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND062",
+        "firstName": "Bipin",
+        "lastName": "Yadav",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Hydra Crane Operator",
+        "joiningDate": "2024-04-08",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Omprakash",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind067",
+      "value": {
+        "_id": "emp_ind067",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND067",
+        "firstName": "Nitin",
+        "lastName": "Dode",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Hydra Crane Operator",
+        "joiningDate": "2024-05-21",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Supanda",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind079",
+      "value": {
+        "_id": "emp_ind079",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND079",
+        "firstName": "Vaibhav",
+        "lastName": "Dode",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Hydra Crane Operator",
+        "joiningDate": "2024-06-30",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Suresh",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind155",
+      "value": {
+        "_id": "emp_ind155",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND155",
+        "firstName": "Bhagyashri",
+        "lastName": "Kulkarni",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "HR",
+        "designation": "Manager",
+        "joiningDate": "2026-02-05",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Hemant",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind161",
+      "value": {
+        "_id": "emp_ind161",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND161",
+        "firstName": "Mangesh",
+        "lastName": "Dandge",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Hydra Crane Operator",
+        "joiningDate": "2026-03-02",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Rupchand"
+      }
+    },
+    {
+      "key": "emp_ind164",
+      "value": {
+        "_id": "emp_ind164",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND164",
+        "firstName": "Hiraj",
+        "lastName": "Bhore",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Maintenance",
+        "designation": "Supervisor",
+        "joiningDate": "2026-03-06",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 16:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Shrihari",
+        "weeklyOff": "Monday"
+      }
+    },
+    {
+      "key": "emp_ind170",
+      "value": {
+        "_id": "emp_ind170",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND170",
+        "firstName": "Durgesh",
+        "lastName": "Walunj",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Billing Officer",
+        "joiningDate": "2026-04-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Somnath",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind171",
+      "value": {
+        "_id": "emp_ind171",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND171",
+        "firstName": "Yuvraj",
+        "lastName": "Mashkhe",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Hydra Crane Operator",
+        "joiningDate": "2026-04-17",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Sitaram",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind177",
+      "value": {
+        "_id": "emp_ind177",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND177",
+        "firstName": "Dnyaneshwar",
+        "lastName": "Bhutampalle",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Billing Officer",
+        "joiningDate": "2026-06-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Mohanrao",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind179",
+      "value": {
+        "_id": "emp_ind179",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND179",
+        "firstName": "Shyam",
+        "lastName": "Bahadur",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Supervisor",
+        "joiningDate": "2026-06-25",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind182",
+      "value": {
+        "_id": "emp_ind182",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND182",
+        "firstName": "Sanket",
+        "lastName": "Deshmukh",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Billing Officer",
+        "joiningDate": "2026-07-14",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Sunilrao",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind184",
+      "value": {
+        "_id": "emp_ind184",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND184",
+        "firstName": "Amol",
+        "lastName": "Deshmukh",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Supervisor",
+        "joiningDate": "2026-07-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Ramchandra",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind188",
+      "value": {
+        "_id": "emp_ind188",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND188",
+        "firstName": "Akash",
+        "lastName": "Sahani",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Hydra Crane Operator",
+        "joiningDate": "2026-09-03",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Kamlesh",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind190",
+      "value": {
+        "_id": "emp_ind190",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND190",
+        "firstName": "Ramesh",
+        "lastName": "Aher",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Supervisor",
+        "joiningDate": "2026-09-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Bhausaheb",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind057",
+      "value": {
+        "_id": "emp_ind057",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND057",
+        "firstName": "Madhusudan",
+        "lastName": "Lahane",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Accounts",
+        "designation": "Accountant",
+        "joiningDate": "2023-07-14",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Navnath"
+      }
+    },
+    {
+      "key": "emp_ind074",
+      "value": {
+        "_id": "emp_ind074",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND074",
+        "firstName": "Ghanashyam",
+        "lastName": "Jadhav",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Operations",
+        "designation": "Plant Incharge",
+        "joiningDate": "2024-08-10",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Nivrutti"
+      }
+    },
+    {
+      "key": "emp_ind034",
+      "value": {
+        "_id": "emp_ind034",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND034",
+        "firstName": "Amit",
+        "lastName": "Jha",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Sales",
+        "designation": "Sales Head",
+        "joiningDate": "2023-04-03",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Kumar Parmeshwar"
+      }
+    },
+    {
+      "key": "emp_ind097",
+      "value": {
+        "_id": "emp_ind097",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND097",
+        "firstName": "Yogesh",
+        "lastName": "Nasre",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Supervisor",
+        "joiningDate": "2024-12-23",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Ramdasji"
+      }
+    },
+    {
+      "key": "emp_ind098",
+      "value": {
+        "_id": "emp_ind098",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND098",
+        "firstName": "Saurav",
+        "lastName": "Jha",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Sales",
+        "designation": "Coordinator",
+        "joiningDate": "2025-01-02",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Kumar Binod Kumar"
+      }
+    },
+    {
+      "key": "emp_ind103",
+      "value": {
+        "_id": "emp_ind103",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND103",
+        "firstName": "Vasudeo",
+        "lastName": "Waghmare",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Rolling Operator",
+        "joiningDate": "2025-01-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Extended Shift (09:00 - 19:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Namdeo"
+      }
+    },
+    {
+      "key": "emp_ind116",
+      "value": {
+        "_id": "emp_ind116",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND116",
+        "firstName": "Rushikant",
+        "lastName": "More",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Rolling Operator",
+        "joiningDate": "2025-06-02",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Extended Shift (09:00 - 19:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Madhukar"
+      }
+    },
+    {
+      "key": "emp_ind115",
+      "value": {
+        "_id": "emp_ind115",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND115",
+        "firstName": "Hemraj",
+        "lastName": "Bawane",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Executive",
+        "joiningDate": "2025-06-16",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Extended Shift (09:00 - 19:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Vijay"
+      }
+    },
+    {
+      "key": "emp_ind125",
+      "value": {
+        "_id": "emp_ind125",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND125",
+        "firstName": "Prasad",
+        "lastName": "Nawale",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Store & Billing Executive",
+        "joiningDate": "2025-07-10",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Shivaji"
+      }
+    },
+    {
+      "key": "emp_ind126",
+      "value": {
+        "_id": "emp_ind126",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND126",
+        "firstName": "Dhanashri",
+        "lastName": "Attarde",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Design",
+        "designation": "Engineer",
+        "joiningDate": "2025-07-16",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Lalit"
+      }
+    },
+    {
+      "key": "emp_ind158",
+      "value": {
+        "_id": "emp_ind158",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND158",
+        "firstName": "Laxmikant",
+        "lastName": "Parit",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Rolling Operator",
+        "joiningDate": "2026-02-09",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Extended Shift (09:00 - 19:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Malkappa"
+      }
+    },
+    {
+      "key": "emp_ind165",
+      "value": {
+        "_id": "emp_ind165",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND165",
+        "firstName": "Santosh",
+        "lastName": "Chormale",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Dispatch",
+        "designation": "Officer",
+        "joiningDate": "2026-03-16",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Extended Shift (09:00 - 19:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Maruti"
+      }
+    },
+    {
+      "key": "emp_ind172",
+      "value": {
+        "_id": "emp_ind172",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND172",
+        "firstName": "Laxman",
+        "lastName": "Masal",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Rolling Operator",
+        "joiningDate": "2026-05-11",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Extended Shift (09:00 - 19:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Bhagvaat"
+      }
+    },
+    {
+      "key": "emp_ind163",
+      "value": {
+        "_id": "emp_ind163",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND163",
+        "firstName": "Layappa",
+        "lastName": "Birajdar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Logistics",
+        "designation": "Asst. Manager",
+        "joiningDate": "2026-07-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Jagadev"
+      }
+    },
+    {
+      "key": "emp_ind094",
+      "value": {
+        "_id": "emp_ind094",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND094",
+        "firstName": "Amolkumar",
+        "lastName": "Awari",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Operations",
+        "designation": "Plant Incharge",
+        "joiningDate": "2024-12-06",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Baban",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind109",
+      "value": {
+        "_id": "emp_ind109",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND109",
+        "firstName": "Sudhakar",
+        "lastName": "Hambarde",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Engineer",
+        "joiningDate": "2025-03-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Bhagwan",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind153",
+      "value": {
+        "_id": "emp_ind153",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND153",
+        "firstName": "Amit",
+        "lastName": "Tiwari",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Quality Assurance",
+        "designation": "Engineer",
+        "joiningDate": "2026-01-12",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Kumar Ghanshyam",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind152",
+      "value": {
+        "_id": "emp_ind152",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND152",
+        "firstName": "Vrushali",
+        "lastName": "Ghare",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Accounts",
+        "designation": "Accountant",
+        "joiningDate": "2026-01-06",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Nitin",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind185",
+      "value": {
+        "_id": "emp_ind185",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND185",
+        "firstName": "Bhimrao",
+        "lastName": "Goswami",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Trainee Engineer",
+        "joiningDate": "2026-07-27",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Prabhakar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind189",
+      "value": {
+        "_id": "emp_ind189",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND189",
+        "firstName": "Akshay",
+        "lastName": "Wajge",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Purchase",
+        "designation": "Sr.Engineer",
+        "joiningDate": "2026-09-15",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Rajendra",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind191",
+      "value": {
+        "_id": "emp_ind191",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND191",
+        "firstName": "Shubham",
+        "lastName": "Rajguru",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Purchase",
+        "designation": "Engineer",
+        "joiningDate": "2026-09-17",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Shankar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind194",
+      "value": {
+        "_id": "emp_ind194",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND194",
+        "firstName": "Abhijit",
+        "lastName": "Borkar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Asst. Manager",
+        "joiningDate": "2026-10-28",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Kerba",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind195",
+      "value": {
+        "_id": "emp_ind195",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND195",
+        "firstName": "Ranjan",
+        "lastName": "Behera",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Supervisor",
+        "joiningDate": "2026-11-05",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "Plant Shift (07:00 - 15:30)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Kumar",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind196",
+      "value": {
+        "_id": "emp_ind196",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND196",
+        "firstName": "Asha",
+        "lastName": "Raut",
+        "gender": "Female",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Accounts",
+        "designation": "Accountant",
+        "joiningDate": "2026-11-12",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 2 Hot Dip Galvanizing, Chakan",
+        "middleName": "Sunil",
+        "weeklyOff": "Sunday"
+      }
+    },
+    {
+      "key": "emp_ind197",
+      "value": {
+        "_id": "emp_ind197",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND197",
+        "firstName": "Ananta",
+        "lastName": "Borole",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Roll Forming line Manager",
+        "joiningDate": "2026-11-17",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Sopan"
+      }
+    },
+    {
+      "key": "emp_ind198",
+      "value": {
+        "_id": "emp_ind198",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND198",
+        "firstName": "Girish",
+        "lastName": "Kshirsagar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Incharge",
+        "joiningDate": "2026-11-23",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 3 Solar, Chakan",
+        "middleName": "Suresh"
+      }
+    },
+    {
+      "key": "emp_ind114",
+      "value": {
+        "_id": "emp_ind114",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND114",
+        "firstName": "Jeevan",
+        "lastName": "Ghatkar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Dispatch",
+        "designation": "Sales & disptech Executive",
+        "joiningDate": "2025-05-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:30 - 18:30)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Damodar"
+      }
+    },
+    {
+      "key": "emp_ind174",
+      "value": {
+        "_id": "emp_ind174",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND174",
+        "firstName": "Swami",
+        "lastName": "Sabale",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "HR",
+        "designation": "Assistant",
+        "joiningDate": "2026-05-25",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Suresh"
+      }
+    },
+    {
+      "key": "emp_ind192",
+      "value": {
+        "_id": "emp_ind192",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND192",
+        "firstName": "Chetan",
+        "lastName": "Zade",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Maintenance",
+        "designation": "Machine Operator",
+        "joiningDate": "2026-09-25",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Shankar"
+      }
+    },
+    {
+      "key": "emp_ind121",
+      "value": {
+        "_id": "emp_ind121",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND121",
+        "firstName": "Ravi",
+        "lastName": "Khandagale",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Dispatch",
+        "designation": "Store & Logistics Executive",
+        "joiningDate": "2025-06-05",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:30 - 18:30)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Uttam"
+      }
+    },
+    {
+      "key": "emp_ind016",
+      "value": {
+        "_id": "emp_ind016",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND016",
+        "firstName": "Ankush",
+        "lastName": "Jadhav",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Maintenance",
+        "designation": "Plant Incharge",
+        "joiningDate": "2016-04-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Mahadeo"
+      }
+    },
+    {
+      "key": "emp_ind018",
+      "value": {
+        "_id": "emp_ind018",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND018",
+        "firstName": "Vitthal",
+        "lastName": "Sherkar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Store & Dispatch",
+        "designation": "Production & Quality Engineer",
+        "joiningDate": "2016-01-04",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "12-Hour Shift (08:00 - 20:00)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Chandrakant"
+      }
+    },
+    {
+      "key": "emp_ind144",
+      "value": {
+        "_id": "emp_ind144",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND144",
+        "firstName": "Sanjay",
+        "lastName": "Rathod",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Admin",
+        "designation": "Driver",
+        "joiningDate": "2025-11-08",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 5 Paperform, Chakan",
+        "middleName": "Kumar Dagaduram"
+      }
+    },
+    {
+      "key": "emp_ind193",
+      "value": {
+        "_id": "emp_ind193",
+        "userId": "",
+        "organizationId": "org_zenith_hq",
+        "employeeCode": "IND193",
+        "firstName": "Aditya",
+        "lastName": "Pawar",
+        "gender": "Male",
+        "dob": "",
+        "bloodGroup": "",
+        "personalEmail": "",
+        "workEmail": "",
+        "phone": "",
+        "department": "Production",
+        "designation": "Supervisor",
+        "joiningDate": "2026-10-01",
+        "employmentType": "FULL_TIME",
+        "status": "ACTIVE",
+        "shift": "General Shift (09:00 - 18:00)",
+        "location": "Unit 4 Structural Fabrication, Chakan",
+        "middleName": "Laxman",
+        "weeklyOff": "Sunday"
       }
     }
   ],
@@ -1635,12 +3849,10 @@
       "key": "dept_hr",
       "value": {
         "_id": "dept_hr",
-        "name": "People Operations & HR",
-        "code": "HR",
-        "headEmployeeId": "emp_hr_01",
-        "headName": "Aditya Kapoor",
-        "description": "Talent acquisition, employee experience, benefits, and statutory compliance.",
-        "createdAt": "2020-01-01T00:00:00Z"
+        "name": "HR",
+        "code": "IND-HR",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
       }
     },
     {
@@ -1653,6 +3865,146 @@
         "headName": "Rajesh Singhania",
         "description": "Corporate payroll, accounting, tax planning, and statutory audit.",
         "createdAt": "2020-01-01T00:00:00Z"
+      }
+    },
+    {
+      "key": "dept_operations",
+      "value": {
+        "_id": "dept_operations",
+        "name": "Operations",
+        "code": "IND-OPER",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_design",
+      "value": {
+        "_id": "dept_design",
+        "name": "Design",
+        "code": "IND-DESI",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_sales",
+      "value": {
+        "_id": "dept_sales",
+        "name": "Sales",
+        "code": "IND-SALE",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_admin",
+      "value": {
+        "_id": "dept_admin",
+        "name": "Admin",
+        "code": "IND-ADMI",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_production",
+      "value": {
+        "_id": "dept_production",
+        "name": "Production",
+        "code": "IND-PROD",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_stores",
+      "value": {
+        "_id": "dept_stores",
+        "name": "Stores",
+        "code": "IND-STOR",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_accounts",
+      "value": {
+        "_id": "dept_accounts",
+        "name": "Accounts",
+        "code": "IND-ACCO",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_dispatch",
+      "value": {
+        "_id": "dept_dispatch",
+        "name": "Dispatch",
+        "code": "IND-DISP",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_quality_assurance",
+      "value": {
+        "_id": "dept_quality_assurance",
+        "name": "Quality Assurance",
+        "code": "IND-QUAL",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_qa_operation",
+      "value": {
+        "_id": "dept_qa_operation",
+        "name": "QA & Operation",
+        "code": "IND-QAOP",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_store_logistics",
+      "value": {
+        "_id": "dept_store_logistics",
+        "name": "Store & Logistics",
+        "code": "IND-STOR",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_maintenance",
+      "value": {
+        "_id": "dept_maintenance",
+        "name": "Maintenance",
+        "code": "IND-MAIN",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "dept_purchase",
+      "value": {
+        "_id": "dept_purchase",
+        "name": "Purchase",
+        "code": "IND-PURC",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.708Z"
+      }
+    },
+    {
+      "key": "dept_store_dispatch",
+      "value": {
+        "_id": "dept_store_dispatch",
+        "name": "Store & Dispatch",
+        "code": "IND-STOR",
+        "description": "",
+        "createdAt": "2026-12-20T15:13:55.708Z"
       }
     }
   ],
@@ -1727,6 +4079,303 @@
         "title": "Payroll & Tax Specialist",
         "departmentName": "Finance & Compliance",
         "level": "L4 - Senior"
+      }
+    },
+    {
+      "key": "desig_plant_head",
+      "value": {
+        "_id": "desig_plant_head",
+        "title": "Plant Head",
+        "departmentName": "Operations",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_engineer",
+      "value": {
+        "_id": "desig_engineer",
+        "title": "Engineer",
+        "departmentName": "Design",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_sales_head",
+      "value": {
+        "_id": "desig_sales_head",
+        "title": "Sales Head",
+        "departmentName": "Sales",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_coordinator",
+      "value": {
+        "_id": "desig_coordinator",
+        "title": "Coordinator",
+        "departmentName": "Sales",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_office_boy",
+      "value": {
+        "_id": "desig_office_boy",
+        "title": "Office Boy",
+        "departmentName": "Admin",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_supervisor",
+      "value": {
+        "_id": "desig_supervisor",
+        "title": "Supervisor",
+        "departmentName": "Production",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_billing_officer",
+      "value": {
+        "_id": "desig_billing_officer",
+        "title": "Billing Officer",
+        "departmentName": "Stores",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_accountant",
+      "value": {
+        "_id": "desig_accountant",
+        "title": "Accountant",
+        "departmentName": "Accounts",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_driver",
+      "value": {
+        "_id": "desig_driver",
+        "title": "Driver",
+        "departmentName": "Admin",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_sr_executive",
+      "value": {
+        "_id": "desig_sr_executive",
+        "title": "Sr.Executive",
+        "departmentName": "HR",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_jr_executive",
+      "value": {
+        "_id": "desig_jr_executive",
+        "title": "Jr.Executive",
+        "departmentName": "Stores",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_operator",
+      "value": {
+        "_id": "desig_operator",
+        "title": "Operator",
+        "departmentName": "Operations",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_head",
+      "value": {
+        "_id": "desig_head",
+        "title": "Head",
+        "departmentName": "Dispatch",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_officer",
+      "value": {
+        "_id": "desig_officer",
+        "title": "Officer",
+        "departmentName": "Dispatch",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_billing_store_head",
+      "value": {
+        "_id": "desig_billing_store_head",
+        "title": "Billing & Store Head",
+        "departmentName": "Store & Logistics",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_housekeeper",
+      "value": {
+        "_id": "desig_housekeeper",
+        "title": "Housekeeper",
+        "departmentName": "Admin",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_maintenance_operator",
+      "value": {
+        "_id": "desig_maintenance_operator",
+        "title": "Maintenance Operator",
+        "departmentName": "Maintenance",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_hydra_crane_operator",
+      "value": {
+        "_id": "desig_hydra_crane_operator",
+        "title": "Hydra Crane Operator",
+        "departmentName": "Dispatch",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_manager",
+      "value": {
+        "_id": "desig_manager",
+        "title": "Manager",
+        "departmentName": "HR",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_plant_incharge",
+      "value": {
+        "_id": "desig_plant_incharge",
+        "title": "Plant Incharge",
+        "departmentName": "Operations",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_rolling_operator",
+      "value": {
+        "_id": "desig_rolling_operator",
+        "title": "Rolling Operator",
+        "departmentName": "Production",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_executive",
+      "value": {
+        "_id": "desig_executive",
+        "title": "Executive",
+        "departmentName": "Dispatch",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_store_billing_executive",
+      "value": {
+        "_id": "desig_store_billing_executive",
+        "title": "Store & Billing Executive",
+        "departmentName": "Store & Logistics",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_asst_manager",
+      "value": {
+        "_id": "desig_asst_manager",
+        "title": "Asst. Manager",
+        "departmentName": "Store & Logistics",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_trainee_engineer",
+      "value": {
+        "_id": "desig_trainee_engineer",
+        "title": "Trainee Engineer",
+        "departmentName": "Production",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_sr_engineer",
+      "value": {
+        "_id": "desig_sr_engineer",
+        "title": "Sr.Engineer",
+        "departmentName": "Purchase",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_roll_forming_line_manager",
+      "value": {
+        "_id": "desig_roll_forming_line_manager",
+        "title": "Roll Forming line Manager",
+        "departmentName": "Production",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_incharge",
+      "value": {
+        "_id": "desig_incharge",
+        "title": "Incharge",
+        "departmentName": "Production",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_sales_disptech_executive",
+      "value": {
+        "_id": "desig_sales_disptech_executive",
+        "title": "Sales & disptech Executive",
+        "departmentName": "Store & Dispatch",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_assistant",
+      "value": {
+        "_id": "desig_assistant",
+        "title": "Assistant",
+        "departmentName": "HR",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_machine_operator",
+      "value": {
+        "_id": "desig_machine_operator",
+        "title": "Machine Operator",
+        "departmentName": "Maintenance",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_store_logistics_executive",
+      "value": {
+        "_id": "desig_store_logistics_executive",
+        "title": "Store & Logistics Executive",
+        "departmentName": "Store & Dispatch",
+        "level": ""
+      }
+    },
+    {
+      "key": "desig_production_quality_engineer",
+      "value": {
+        "_id": "desig_production_quality_engineer",
+        "title": "Production & Quality Engineer",
+        "departmentName": "Store & Dispatch",
+        "level": ""
       }
     }
   ],
@@ -2202,6 +4851,7 @@
     {
       "key": "doc_001",
       "value": {
+        "_id": "doc_001",
         "employeeId": "emp_emp_01",
         "employeeName": "Rohan Verma",
         "employeeCode": "RHA-042",
@@ -2216,13 +4866,13 @@
         "uploadedAt": "2022-09-02T10:15:00Z",
         "status": "VERIFIED",
         "verifiedBy": "Aditya Kapoor (HR Lead)",
-        "verifiedAt": "2022-09-03T14:20:00Z",
-        "_id": "doc_001"
+        "verifiedAt": "2022-09-03T14:20:00Z"
       }
     },
     {
       "key": "doc_002",
       "value": {
+        "_id": "doc_002",
         "employeeId": "emp_emp_01",
         "employeeName": "Rohan Verma",
         "employeeCode": "RHA-042",
@@ -2236,13 +4886,13 @@
         "uploadedAt": "2022-08-25T11:00:00Z",
         "status": "VERIFIED",
         "verifiedBy": "Aditya Kapoor (HR Lead)",
-        "verifiedAt": "2022-08-26T09:30:00Z",
-        "_id": "doc_002"
+        "verifiedAt": "2022-08-26T09:30:00Z"
       }
     },
     {
       "key": "doc_003",
       "value": {
+        "_id": "doc_003",
         "employeeId": "emp_emp_01",
         "employeeName": "Rohan Verma",
         "employeeCode": "RHA-042",
@@ -2256,13 +4906,13 @@
         "uploadedAt": "2022-09-02T10:20:00Z",
         "status": "VERIFIED",
         "verifiedBy": "Aditya Kapoor (HR Lead)",
-        "verifiedAt": "2022-09-03T14:22:00Z",
-        "_id": "doc_003"
+        "verifiedAt": "2022-09-03T14:22:00Z"
       }
     },
     {
       "key": "doc_004",
       "value": {
+        "_id": "doc_004",
         "employeeId": "emp_emp_01",
         "employeeName": "Rohan Verma",
         "employeeCode": "RHA-042",
@@ -2277,13 +4927,13 @@
         "uploadedAt": "2024-03-10T16:00:00Z",
         "status": "VERIFIED",
         "verifiedBy": "Aditya Kapoor (HR Lead)",
-        "verifiedAt": "2024-03-11T10:00:00Z",
-        "_id": "doc_004"
+        "verifiedAt": "2024-03-11T10:00:00Z"
       }
     },
     {
       "key": "doc_005",
       "value": {
+        "_id": "doc_005",
         "employeeId": "emp_new_hire",
         "employeeName": "Pooja Iyer",
         "employeeCode": "RHA-089",
@@ -2296,13 +4946,13 @@
         "expiryDate": "2028-04-20",
         "uploadedBy": "Pooja Iyer",
         "uploadedAt": "2026-09-21T09:40:00Z",
-        "status": "PENDING",
-        "_id": "doc_005"
+        "status": "PENDING"
       }
     },
     {
       "key": "doc_006",
       "value": {
+        "_id": "doc_006",
         "employeeId": "emp_new_hire",
         "employeeName": "Pooja Iyer",
         "employeeCode": "RHA-089",
@@ -2314,13 +4964,13 @@
         "fileSize": "2.8 MB",
         "uploadedBy": "Pooja Iyer",
         "uploadedAt": "2026-09-21T09:45:00Z",
-        "status": "PENDING",
-        "_id": "doc_006"
+        "status": "PENDING"
       }
     },
     {
       "key": "doc_007",
       "value": {
+        "_id": "doc_007",
         "employeeId": "emp_new_hire",
         "employeeName": "Pooja Iyer",
         "employeeCode": "RHA-089",
@@ -2332,13 +4982,13 @@
         "fileSize": "1.2 MB",
         "uploadedBy": "Pooja Iyer",
         "uploadedAt": "2026-09-21T09:50:00Z",
-        "status": "PENDING",
-        "_id": "doc_007"
+        "status": "PENDING"
       }
     },
     {
       "key": "doc_008",
       "value": {
+        "_id": "doc_008",
         "employeeId": "emp_devops_01",
         "employeeName": "Vikramaditya Rao",
         "employeeCode": "RHA-055",
@@ -2353,13 +5003,13 @@
         "uploadedAt": "2023-05-20T14:10:00Z",
         "status": "VERIFIED",
         "verifiedBy": "Aditya Kapoor (HR Lead)",
-        "verifiedAt": "2023-05-21T11:00:00Z",
-        "_id": "doc_008"
+        "verifiedAt": "2023-05-21T11:00:00Z"
       }
     },
     {
       "key": "doc_009",
       "value": {
+        "_id": "doc_009",
         "employeeId": "emp_mgr_01",
         "employeeName": "Arjun Khanna",
         "employeeCode": "RHA-015",
@@ -2373,8 +5023,7 @@
         "uploadedAt": "2021-06-15T09:00:00Z",
         "status": "VERIFIED",
         "verifiedBy": "Ananya Mehta (CEO)",
-        "verifiedAt": "2021-06-16T12:00:00Z",
-        "_id": "doc_009"
+        "verifiedAt": "2021-06-16T12:00:00Z"
       }
     }
   ],
@@ -2474,6 +5123,125 @@
         "departments": [],
         "isActive": true,
         "createdAt": "2026-01-01T00:00:00Z"
+      }
+    },
+    {
+      "key": "shift_general_shift_09_00_18_00",
+      "value": {
+        "_id": "shift_general_shift_09_00_18_00",
+        "name": "General Shift (09:00 - 18:00)",
+        "code": "SFT-0900-1800",
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "expectedHours": 8.0,
+        "breakMinutes": 60,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "shift_plant_shift_07_00_15_30",
+      "value": {
+        "_id": "shift_plant_shift_07_00_15_30",
+        "name": "Plant Shift (07:00 - 15:30)",
+        "code": "SFT-0700-1530",
+        "startTime": "07:00",
+        "endTime": "15:30",
+        "expectedHours": 7.5,
+        "breakMinutes": 60,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "shift_plant_shift_07_00_16_00",
+      "value": {
+        "_id": "shift_plant_shift_07_00_16_00",
+        "name": "Plant Shift (07:00 - 16:00)",
+        "code": "SFT-0700-1600",
+        "startTime": "07:00",
+        "endTime": "16:00",
+        "expectedHours": 8.0,
+        "breakMinutes": 60,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "shift_extended_shift_09_00_19_00",
+      "value": {
+        "_id": "shift_extended_shift_09_00_19_00",
+        "name": "Extended Shift (09:00 - 19:00)",
+        "code": "SFT-0900-1900",
+        "startTime": "09:00",
+        "endTime": "19:00",
+        "expectedHours": 9.0,
+        "breakMinutes": 60,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "shift_general_shift_09_30_18_30",
+      "value": {
+        "_id": "shift_general_shift_09_30_18_30",
+        "name": "General Shift (09:30 - 18:30)",
+        "code": "SFT-0930-1830",
+        "startTime": "09:30",
+        "endTime": "18:30",
+        "expectedHours": 8.0,
+        "breakMinutes": 60,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "shift_12_hour_shift_08_00_20_00",
+      "value": {
+        "_id": "shift_12_hour_shift_08_00_20_00",
+        "name": "12-Hour Shift (08:00 - 20:00)",
+        "code": "SFT-0800-2000",
+        "startTime": "08:00",
+        "endTime": "20:00",
+        "expectedHours": 11.0,
+        "breakMinutes": 60,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.704Z"
+      }
+    },
+    {
+      "key": "shift_day_shift_08_00_18_30",
+      "value": {
+        "_id": "shift_day_shift_08_00_18_30",
+        "name": "Day Shift (08:00 - 18:30)",
+        "code": "SFT-0800-1830",
+        "startTime": "08:00",
+        "endTime": "18:30",
+        "expectedHours": 10.0,
+        "breakMinutes": 30,
+        "gracePeriodMinutes": 15,
+        "isNightShift": false,
+        "departments": [],
+        "isActive": true,
+        "createdAt": "2026-12-20T15:13:55.712Z"
       }
     }
   ],
@@ -2803,6 +5571,1191 @@
         "extraDayCredit": 0,
         "extraPayTier": "NONE"
       }
+    },
+    {
+      "key": "att_reg_ind180_20261102",
+      "value": {
+        "_id": "att_reg_ind180_20261102",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-02",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261103",
+      "value": {
+        "_id": "att_reg_ind180_20261103",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-03",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261104",
+      "value": {
+        "_id": "att_reg_ind180_20261104",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-04",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261105",
+      "value": {
+        "_id": "att_reg_ind180_20261105",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-05",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261106",
+      "value": {
+        "_id": "att_reg_ind180_20261106",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-06",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261107",
+      "value": {
+        "_id": "att_reg_ind180_20261107",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-07",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261112",
+      "value": {
+        "_id": "att_reg_ind180_20261112",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-12",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 0,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 0,
+        "overtimeMinutes": 0,
+        "overtimeHours": 0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "ABSENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261113",
+      "value": {
+        "_id": "att_reg_ind180_20261113",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-13",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261114",
+      "value": {
+        "_id": "att_reg_ind180_20261114",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-14",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261116",
+      "value": {
+        "_id": "att_reg_ind180_20261116",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-16",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261117",
+      "value": {
+        "_id": "att_reg_ind180_20261117",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-17",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261118",
+      "value": {
+        "_id": "att_reg_ind180_20261118",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-18",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 0,
+        "overtimeHours": 0.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261119",
+      "value": {
+        "_id": "att_reg_ind180_20261119",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-19",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261120",
+      "value": {
+        "_id": "att_reg_ind180_20261120",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-20",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261121",
+      "value": {
+        "_id": "att_reg_ind180_20261121",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-21",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261123",
+      "value": {
+        "_id": "att_reg_ind180_20261123",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-23",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261124",
+      "value": {
+        "_id": "att_reg_ind180_20261124",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-24",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261125",
+      "value": {
+        "_id": "att_reg_ind180_20261125",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-25",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261126",
+      "value": {
+        "_id": "att_reg_ind180_20261126",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-26",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 570,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 9.0,
+        "overtimeMinutes": 60,
+        "overtimeHours": 1.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "17:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261127",
+      "value": {
+        "_id": "att_reg_ind180_20261127",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-27",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 570,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 9.0,
+        "overtimeMinutes": 60,
+        "overtimeHours": 1.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "17:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261128",
+      "value": {
+        "_id": "att_reg_ind180_20261128",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-28",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 690,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.0,
+        "overtimeMinutes": 180,
+        "overtimeHours": 3.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "06:00",
+        "checkOutTime": "17:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind180_20261130",
+      "value": {
+        "_id": "att_reg_ind180_20261130",
+        "employeeId": "emp_ind180",
+        "employeeName": "Pramod Sathe",
+        "employeeCode": "IND180",
+        "department": "Operations",
+        "date": "2026-11-30",
+        "shiftName": "Day Shift (08:00 - 18:30)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261102",
+      "value": {
+        "_id": "att_reg_ind181_20261102",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-02",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 12.0,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261103",
+      "value": {
+        "_id": "att_reg_ind181_20261103",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-03",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 12.0,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261104",
+      "value": {
+        "_id": "att_reg_ind181_20261104",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-04",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 12.0,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261105",
+      "value": {
+        "_id": "att_reg_ind181_20261105",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-05",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 510,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 8.0,
+        "overtimeMinutes": 0,
+        "overtimeHours": 0.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "16:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261106",
+      "value": {
+        "_id": "att_reg_ind181_20261106",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-06",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261107",
+      "value": {
+        "_id": "att_reg_ind181_20261107",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-07",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 510,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 8.0,
+        "overtimeMinutes": 0,
+        "overtimeHours": 0.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "16:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261112",
+      "value": {
+        "_id": "att_reg_ind181_20261112",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-12",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261113",
+      "value": {
+        "_id": "att_reg_ind181_20261113",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-13",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 12.0,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261114",
+      "value": {
+        "_id": "att_reg_ind181_20261114",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-14",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 12.0,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261116",
+      "value": {
+        "_id": "att_reg_ind181_20261116",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-16",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261117",
+      "value": {
+        "_id": "att_reg_ind181_20261117",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-17",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261118",
+      "value": {
+        "_id": "att_reg_ind181_20261118",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-18",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261119",
+      "value": {
+        "_id": "att_reg_ind181_20261119",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-19",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 630,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 10.0,
+        "overtimeMinutes": 120,
+        "overtimeHours": 2.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "18:30",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261120",
+      "value": {
+        "_id": "att_reg_ind181_20261120",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-20",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261121",
+      "value": {
+        "_id": "att_reg_ind181_20261121",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-21",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 1440,
+        "breakMinutes": 0,
+        "effectiveWorkingHours": 24.0,
+        "overtimeMinutes": 960,
+        "overtimeHours": 16.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "08:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261123",
+      "value": {
+        "_id": "att_reg_ind181_20261123",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-23",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261124",
+      "value": {
+        "_id": "att_reg_ind181_20261124",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-24",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261125",
+      "value": {
+        "_id": "att_reg_ind181_20261125",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-25",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261126",
+      "value": {
+        "_id": "att_reg_ind181_20261126",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-26",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261127",
+      "value": {
+        "_id": "att_reg_ind181_20261127",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-27",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261128",
+      "value": {
+        "_id": "att_reg_ind181_20261128",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-28",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
+    },
+    {
+      "key": "att_reg_ind181_20261130",
+      "value": {
+        "_id": "att_reg_ind181_20261130",
+        "employeeId": "emp_ind181",
+        "employeeName": "Vishambhar Dandotiya",
+        "employeeCode": "IND181",
+        "department": "Operations",
+        "date": "2026-11-30",
+        "shiftName": "12-Hour Shift (08:00 - 20:00)",
+        "shiftExpectedHours": 8,
+        "totalMinutesWorked": 720,
+        "breakMinutes": 30,
+        "effectiveWorkingHours": 11.5,
+        "overtimeMinutes": 240,
+        "overtimeHours": 4.0,
+        "isNightShift": false,
+        "extraDayCredit": 0,
+        "extraPayTier": "NONE",
+        "status": "PRESENT",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "source": "ATTENDANCE_REGISTER",
+        "checkInTime": "08:00",
+        "checkOutTime": "20:00",
+        "workMode": "WORK_FROM_OFFICE"
+      }
     }
   ],
   "lifecycleEvents": [
@@ -2823,7 +6776,8 @@
         "initiatedAt": "2024-01-05T10:00:00Z",
         "approvalStatus": "APPROVED",
         "notes": "Approved during annual Q4 executive performance calibration."
-      }
+      },
+      "seq": 4
     },
     {
       "key": "lc_002",
@@ -2842,7 +6796,8 @@
         "initiatedAt": "2023-07-20T14:30:00Z",
         "approvalStatus": "APPROVED",
         "notes": "Board-approved executive promotion."
-      }
+      },
+      "seq": 3
     },
     {
       "key": "lc_003",
@@ -2860,7 +6815,8 @@
         "initiatedBy": "Arjun Khanna (Director of Engineering)",
         "initiatedAt": "2023-07-08T09:15:00Z",
         "approvalStatus": "APPROVED"
-      }
+      },
+      "seq": 2
     },
     {
       "key": "lc_004",
@@ -2878,12 +6834,13 @@
         "initiatedBy": "Ananya Mehta (CEO)",
         "initiatedAt": "2024-03-25T11:20:00Z",
         "approvalStatus": "APPROVED"
-      }
+      },
+      "seq": 1
     }
   ],
   "auditLogs": [
     {
-      "key": "aud_1791535131114_903",
+      "key": "aud_1797779656004_938",
       "value": {
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
@@ -2895,13 +6852,33 @@
         "details": {
           "onboardingCompleted": true
         },
+        "_id": "aud_1797779656004_938",
+        "timestamp": "2026-12-20T15:14:16.004Z"
+      },
+      "seq": 20
+    },
+    {
+      "key": "aud_1791535131114_903",
+      "value": {
         "_id": "aud_1791535131114_903",
+        "userId": "usr_admin_01",
+        "userEmail": "admin@indmarkgroup.com",
+        "role": "ADMIN",
+        "action": "USER_LOGIN",
+        "module": "AUTH",
+        "entity": "User",
+        "entityId": "usr_admin_01",
+        "details": {
+          "onboardingCompleted": true
+        },
         "timestamp": "2026-10-09T08:38:51.114Z"
-      }
+      },
+      "seq": 15
     },
     {
       "key": "aud_1791535086502_293",
       "value": {
+        "_id": "aud_1791535086502_293",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -2912,13 +6889,14 @@
         "details": {
           "onboardingCompleted": true
         },
-        "_id": "aud_1791535086502_293",
         "timestamp": "2026-10-09T08:38:06.502Z"
-      }
+      },
+      "seq": 14
     },
     {
       "key": "aud_1791535062583_465",
       "value": {
+        "_id": "aud_1791535062583_465",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -2929,13 +6907,14 @@
         "details": {
           "onboardingCompleted": true
         },
-        "_id": "aud_1791535062583_465",
         "timestamp": "2026-10-09T08:37:42.583Z"
-      }
+      },
+      "seq": 13
     },
     {
       "key": "aud_1791535045029_650",
       "value": {
+        "_id": "aud_1791535045029_650",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -2946,13 +6925,14 @@
         "details": {
           "onboardingCompleted": true
         },
-        "_id": "aud_1791535045029_650",
         "timestamp": "2026-10-09T08:37:25.029Z"
-      }
+      },
+      "seq": 12
     },
     {
       "key": "aud_1791535036412_696",
       "value": {
+        "_id": "aud_1791535036412_696",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -2963,13 +6943,14 @@
         "details": {
           "onboardingCompleted": true
         },
-        "_id": "aud_1791535036412_696",
         "timestamp": "2026-10-09T08:37:16.412Z"
-      }
+      },
+      "seq": 11
     },
     {
       "key": "aud_1791535028697_908",
       "value": {
+        "_id": "aud_1791535028697_908",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -2980,13 +6961,14 @@
         "details": {
           "onboardingCompleted": true
         },
-        "_id": "aud_1791535028697_908",
         "timestamp": "2026-10-09T08:37:08.697Z"
-      }
+      },
+      "seq": 10
     },
     {
       "key": "aud_1791535022703_485",
       "value": {
+        "_id": "aud_1791535022703_485",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -2997,13 +6979,14 @@
         "details": {
           "onboardingCompleted": true
         },
-        "_id": "aud_1791535022703_485",
         "timestamp": "2026-10-09T08:37:02.703Z"
-      }
+      },
+      "seq": 9
     },
     {
       "key": "aud_1791527420146_788",
       "value": {
+        "_id": "aud_1791527420146_788",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -3014,13 +6997,14 @@
         "details": {
           "remarks": "Update the profile\n"
         },
-        "_id": "aud_1791527420146_788",
         "timestamp": "2026-10-09T06:30:20.146Z"
-      }
+      },
+      "seq": 8
     },
     {
       "key": "aud_1791526873692_585",
       "value": {
+        "_id": "aud_1791526873692_585",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -3034,13 +7018,14 @@
           "expiresAt": "2026-10-11T06:21:13.216Z",
           "validForHours": 48
         },
-        "_id": "aud_1791526873692_585",
         "timestamp": "2026-10-09T06:21:13.692Z"
-      }
+      },
+      "seq": 7
     },
     {
       "key": "aud_1791526873215_981",
       "value": {
+        "_id": "aud_1791526873215_981",
         "userId": "usr_admin_01",
         "userEmail": "admin@indmarkgroup.com",
         "role": "ADMIN",
@@ -3053,9 +7038,9 @@
           "name": "Anvita Kashikar",
           "department": "Engineering & Technology"
         },
-        "_id": "aud_1791526873215_981",
         "timestamp": "2026-10-09T06:21:13.215Z"
-      }
+      },
+      "seq": 6
     },
     {
       "key": "aud_seed_01",
@@ -3073,7 +7058,8 @@
           "departments": 5
         },
         "timestamp": "2026-10-09T06:20:31.769Z"
-      }
+      },
+      "seq": 5
     }
   ],
   "notifications": [
@@ -3087,7 +7073,8 @@
         "type": "ONBOARDING",
         "isRead": false,
         "createdAt": "2026-10-09T06:30:20.146Z"
-      }
+      },
+      "seq": 16
     }
   ],
   "leaveBalances": [
@@ -3907,7 +7894,8 @@
         "acknowledgedAt": "2024-01-15T09:30:00Z",
         "ipAddress": "198.51.100.42",
         "digitalSignature": "Vikramaditya Rao (RHA-042)"
-      }
+      },
+      "seq": 17
     },
     {
       "key": "ack_dc_002",
@@ -3919,7 +7907,8 @@
         "acknowledgedAt": "2024-03-05T14:15:00Z",
         "ipAddress": "198.51.100.42",
         "digitalSignature": "Vikramaditya Rao (RHA-042)"
-      }
+      },
+      "seq": 18
     },
     {
       "key": "ack_dc_003",
@@ -3931,7 +7920,8 @@
         "acknowledgedAt": "2024-01-15T09:35:00Z",
         "ipAddress": "198.51.100.42",
         "digitalSignature": "Vikramaditya Rao(RHA-042)"
-      }
+      },
+      "seq": 19
     }
   ],
   "poshCases": [
@@ -4703,6 +8693,836 @@
           "totalPayable": 28433
         },
         "notes": "Eligible for re-hire. Separation executed cordially on mutual agreement."
+      }
+    }
+  ],
+  "letterTemplates": [
+    {
+      "key": "tmpl_offer",
+      "value": {
+        "_id": "tmpl_offer",
+        "organizationId": "org_zenith_hq",
+        "title": "Standard Employment Offer Letter",
+        "category": "OFFER",
+        "subject": "Employment Offer with Anusyuti",
+        "content": "<div style=\"font-family: Arial, sans-serif; padding: 20px; color: #1e293b;\">\n  <h2 style=\"color: #023b77; border-bottom: 2px solid #039583; padding-bottom: 8px;\">OFFER OF EMPLOYMENT</h2>\n  <p><strong>Date:</strong> {{joining_date}}</p>\n  <p>Dear <strong>{{employee_name}}</strong>,</p>\n  <p>We are thrilled to offer you the position of <strong>{{designation}}</strong> within the <strong>{{department}}</strong> department at <strong>{{company_name}}</strong>. Your annual compensation package will be <strong>{{salary}}</strong>.</p>\n  <p>We believe your skills and expertise will be a phenomenal addition to our team.</p>\n  <br/><br/>\n  <p>Sincerely,</p>\n  <p><strong>HR Operations</strong><br/>{{company_name}}<br/>{{company_address}}</p>\n</div>",
+        "createdAt": "2026-12-20T13:59:35.076Z",
+        "updatedAt": "2026-12-20T13:59:35.076Z"
+      }
+    },
+    {
+      "key": "tmpl_promo",
+      "value": {
+        "_id": "tmpl_promo",
+        "organizationId": "org_zenith_hq",
+        "title": "Promotion & Salary Increment Notice",
+        "category": "PROMOTION",
+        "subject": "Promotion to {{designation}}",
+        "content": "<div style=\"font-family: Arial, sans-serif; padding: 20px; color: #1e293b;\">\n  <h2 style=\"color: #023b77; border-bottom: 2px solid #039583; padding-bottom: 8px;\">CAREER ADVANCEMENT & PROMOTION</h2>\n  <p><strong>Date:</strong> {{joining_date}}</p>\n  <p>Dear <strong>{{employee_name}}</strong>,</p>\n  <p>In recognition of your exceptional contributions and leadership, <strong>{{company_name}}</strong> is proud to promote you to <strong>{{designation}}</strong> in the <strong>{{department}}</strong> department.</p>\n  <p>Thank you for your continuous dedication and excellence.</p>\n  <br/><br/>\n  <p>Warm regards,</p>\n  <p><strong>Executive Management</strong><br/>{{company_name}}</p>\n</div>",
+        "createdAt": "2026-12-20T13:59:35.076Z",
+        "updatedAt": "2026-12-20T13:59:35.076Z"
+      }
+    }
+  ],
+  "insuranceEnrollments": [
+    {
+      "key": "emp_admin_01",
+      "value": {
+        "_id": "ins_enr_01",
+        "employeeId": "emp_admin_01",
+        "employeeName": "Indmark Admin",
+        "employeeCode": "RHA-001",
+        "grade": "Executive",
+        "sumInsured": 1000000,
+        "premiumAnnual": 12000,
+        "monthlyPayrollDeduction": 1000,
+        "dependents": [
+          {
+            "name": "Priya Admin",
+            "relation": "Spouse",
+            "dob": "1992-05-14",
+            "gender": "Female"
+          },
+          {
+            "name": "Aarav Admin",
+            "relation": "Child",
+            "dob": "2020-11-10",
+            "gender": "Male"
+          }
+        ],
+        "eCardNumber": "MA-GMC-2025-001948",
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "key": "emp_emp_01",
+      "value": {
+        "_id": "ins_enr_02",
+        "employeeId": "emp_emp_01",
+        "employeeName": "Vikramaditya Rao",
+        "employeeCode": "RHA-042",
+        "grade": "Manager",
+        "sumInsured": 750000,
+        "premiumAnnual": 9000,
+        "monthlyPayrollDeduction": 750,
+        "dependents": [
+          {
+            "name": "Sunita Rao",
+            "relation": "Mother",
+            "dob": "1965-03-20",
+            "gender": "Female"
+          }
+        ],
+        "eCardNumber": "MA-GMC-2025-008291",
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "key": "emp_hr_01",
+      "value": {
+        "_id": "ins_enr_03",
+        "employeeId": "emp_hr_01",
+        "employeeName": "Aditya Kapoor",
+        "employeeCode": "RHA-008",
+        "grade": "Manager",
+        "sumInsured": 750000,
+        "premiumAnnual": 9000,
+        "monthlyPayrollDeduction": 750,
+        "dependents": [
+          {
+            "name": "Meera Kapoor",
+            "relation": "Spouse",
+            "dob": "1990-12-01",
+            "gender": "Female"
+          },
+          {
+            "name": "Rohan Kapoor",
+            "relation": "Child",
+            "dob": "2018-04-15",
+            "gender": "Male"
+          }
+        ],
+        "eCardNumber": "MA-GMC-2025-004192",
+        "status": "ACTIVE"
+      }
+    },
+    {
+      "key": "emp_devops_01",
+      "value": {
+        "_id": "ins_enr_04",
+        "employeeId": "emp_devops_01",
+        "employeeName": "Rohan Verma",
+        "employeeCode": "RHA-055",
+        "grade": "Staff",
+        "sumInsured": 500000,
+        "premiumAnnual": 6000,
+        "monthlyPayrollDeduction": 500,
+        "dependents": [],
+        "eCardNumber": "MA-GMC-2025-009483",
+        "status": "ACTIVE"
+      }
+    }
+  ],
+  "insuranceClaims": [
+    {
+      "key": "ins_clm_01",
+      "value": {
+        "_id": "ins_clm_01",
+        "employeeId": "emp_emp_01",
+        "employeeName": "Vikramaditya Rao",
+        "employeeCode": "RHA-042",
+        "patientName": "Sunita Rao",
+        "relation": "Mother",
+        "hospitalName": "Manipal Hospital, Bengaluru",
+        "admissionDate": "2026-09-10",
+        "dischargeDate": "2026-09-14",
+        "claimType": "CASHLESS",
+        "amountRequested": 48500,
+        "amountApproved": 48500,
+        "status": "SETTLED",
+        "diagnosis": "Acute Gastroenteritis with Dehydration",
+        "submittedAt": "2026-09-15T10:30:00Z",
+        "tpaRemarks": "Approved and settled directly with hospital network.",
+        "documents": [
+          "DischargeSummary.pdf",
+          "HospitalBill_Manipal.pdf"
+        ]
+      }
+    },
+    {
+      "key": "ins_clm_02",
+      "value": {
+        "_id": "ins_clm_02",
+        "employeeId": "emp_hr_01",
+        "employeeName": "Aditya Kapoor",
+        "employeeCode": "RHA-008",
+        "patientName": "Meera Kapoor",
+        "relation": "Spouse",
+        "hospitalName": "Apollo Hospitals, Bannerghatta Road",
+        "admissionDate": "2026-10-01",
+        "dischargeDate": "2026-10-03",
+        "claimType": "CASHLESS",
+        "amountRequested": 32000,
+        "status": "TPA_REVIEW",
+        "diagnosis": "Dengue Fever with Thrombocytopenia",
+        "submittedAt": "2026-10-04T09:15:00Z",
+        "tpaRemarks": "Under review by MediAssist TPA medical desk.",
+        "documents": [
+          "Apollo_Estimate.pdf",
+          "BloodTestReports.pdf"
+        ]
+      }
+    },
+    {
+      "key": "ins_clm_03",
+      "value": {
+        "_id": "ins_clm_03",
+        "employeeId": "emp_devops_01",
+        "employeeName": "Rohan Verma",
+        "employeeCode": "RHA-055",
+        "patientName": "Rohan Verma",
+        "relation": "Self",
+        "hospitalName": "Fortis Hospital, Cunningham Road",
+        "admissionDate": "2026-09-20",
+        "dischargeDate": "2026-09-22",
+        "claimType": "REIMBURSEMENT",
+        "amountRequested": 18500,
+        "amountApproved": 16000,
+        "status": "QUERY_RAISED",
+        "diagnosis": "Severe Upper Respiratory Tract Infection",
+        "submittedAt": "2026-09-23T14:00:00Z",
+        "tpaRemarks": "Query raised: Please provide itemized pharmacy bills.",
+        "documents": [
+          "Prescription_Fortis.pdf"
+        ]
+      }
+    }
+  ],
+  "wageRegisters": [
+    {
+      "key": "wage_ind180_2026_11",
+      "value": {
+        "_id": "wage_ind180_2026_11",
+        "employeeId": "emp_ind180",
+        "employeeCode": "IND180",
+        "employeeName": "Pramod Popat Sathe",
+        "department": "Operations",
+        "designation": "Operator",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "month": "2026-11",
+        "dailyRate": 620.0,
+        "arrears": 0,
+        "pfEmployee": 0,
+        "pfEmployer": 0,
+        "days": [
+          {
+            "date": "2026-11-01",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-02",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-03",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-04",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-05",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-06",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-07",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-08",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-09",
+            "status": "PH"
+          },
+          {
+            "date": "2026-11-10",
+            "status": "PH"
+          },
+          {
+            "date": "2026-11-11",
+            "status": "PH"
+          },
+          {
+            "date": "2026-11-12",
+            "status": "A"
+          },
+          {
+            "date": "2026-11-13",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-14",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-15",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-16",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-17",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-18",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 0.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-19",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-20",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-21",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-22",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-23",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-24",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-25",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-26",
+            "status": "P",
+            "in": "08:00",
+            "out": "17:30",
+            "grossHours": 9.5,
+            "lunchHours": 0.5,
+            "workHours": 9.0,
+            "otHours": 1.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-27",
+            "status": "P",
+            "in": "08:00",
+            "out": "17:30",
+            "grossHours": 9.5,
+            "lunchHours": 0.5,
+            "workHours": 9.0,
+            "otHours": 1.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-28",
+            "status": "P",
+            "in": "06:00",
+            "out": "17:30",
+            "grossHours": 11.5,
+            "lunchHours": 0.5,
+            "workHours": 11.0,
+            "otHours": 3.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-29",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          }
+        ],
+        "source": "Attendance Sheet Excel ..xls",
+        "createdAt": "2026-12-20T15:13:55.712Z",
+        "totals": {
+          "dailyRate": 620.0,
+          "hourlyRate": 77.5,
+          "presentDays": 21,
+          "paidHolidays": 3,
+          "paidDays": 24,
+          "weeklyOffs": 5,
+          "absentDays": 1,
+          "basicEarning": 14880.0,
+          "otHours": 39.0,
+          "otAmount": 3022.5,
+          "arrears": 0.0,
+          "earning": 17902.5,
+          "pfEmployee": 0.0,
+          "esiEmployee": 134.27,
+          "professionalTax": 200,
+          "netPay": 17568.23,
+          "pfEmployer": 0.0,
+          "esiEmployer": 581.83,
+          "ctc": 18484.33
+        }
+      }
+    },
+    {
+      "key": "wage_ind181_2026_11",
+      "value": {
+        "_id": "wage_ind181_2026_11",
+        "employeeId": "emp_ind181",
+        "employeeCode": "IND181",
+        "employeeName": "Vishambhar Vidhyaram Dandotiya",
+        "department": "Operations",
+        "designation": "Operator",
+        "location": "Unit 1 Cable Tray, Bhosari",
+        "month": "2026-11",
+        "dailyRate": 920.0,
+        "arrears": 0,
+        "pfEmployee": 3000,
+        "pfEmployer": 3250,
+        "esiEmployeeOverride": 500,
+        "days": [
+          {
+            "date": "2026-11-01",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-02",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.0,
+            "workHours": 12.0,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-03",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.0,
+            "workHours": 12.0,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-04",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.0,
+            "workHours": 12.0,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-05",
+            "status": "P",
+            "in": "08:00",
+            "out": "16:30",
+            "grossHours": 8.5,
+            "lunchHours": 0.5,
+            "workHours": 8.0,
+            "otHours": 0.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-06",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-07",
+            "status": "P",
+            "in": "08:00",
+            "out": "16:30",
+            "grossHours": 8.5,
+            "lunchHours": 0.5,
+            "workHours": 8.0,
+            "otHours": 0.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-08",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-09",
+            "status": "PH"
+          },
+          {
+            "date": "2026-11-10",
+            "status": "PH"
+          },
+          {
+            "date": "2026-11-11",
+            "status": "PH"
+          },
+          {
+            "date": "2026-11-12",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-13",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.0,
+            "workHours": 12.0,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-14",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.0,
+            "workHours": 12.0,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-15",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-16",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-17",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-18",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-19",
+            "status": "P",
+            "in": "08:00",
+            "out": "18:30",
+            "grossHours": 10.5,
+            "lunchHours": 0.5,
+            "workHours": 10.0,
+            "otHours": 2.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-20",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-21",
+            "status": "P",
+            "in": "08:00",
+            "out": "08:00",
+            "grossHours": 24.0,
+            "lunchHours": 0.0,
+            "workHours": 24.0,
+            "otHours": 16.0,
+            "overnight": true
+          },
+          {
+            "date": "2026-11-22",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-23",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-24",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-25",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-26",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-27",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-28",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          },
+          {
+            "date": "2026-11-29",
+            "status": "WO"
+          },
+          {
+            "date": "2026-11-30",
+            "status": "P",
+            "in": "08:00",
+            "out": "20:00",
+            "grossHours": 12.0,
+            "lunchHours": 0.5,
+            "workHours": 11.5,
+            "otHours": 4.0,
+            "overnight": false
+          }
+        ],
+        "source": "Attendance Sheet Excel ..xls",
+        "createdAt": "2026-12-20T15:13:55.713Z",
+        "totals": {
+          "dailyRate": 920.0,
+          "hourlyRate": 115.0,
+          "presentDays": 22,
+          "paidHolidays": 3,
+          "paidDays": 25,
+          "weeklyOffs": 5,
+          "absentDays": 0,
+          "basicEarning": 23000.0,
+          "otHours": 88.0,
+          "otAmount": 10120.0,
+          "arrears": 0.0,
+          "earning": 33120.0,
+          "pfEmployee": 3000.0,
+          "esiEmployee": 500.0,
+          "professionalTax": 200,
+          "netPay": 29420.0,
+          "pfEmployer": 3250.0,
+          "esiEmployer": 1076.4,
+          "ctc": 37446.4
+        }
       }
     }
   ]

@@ -398,7 +398,7 @@ async def referral_resume(ref_id: str, user: dict = CurrentUser):
         raise ApiError(404, "Resume not found.")
     if user["role"] != "ADMIN" and r.get("referredById") not in (user["_id"], user.get("employeeId")):
         raise ApiError(403, "Only HR or the referrer can view this resume.")
-    path = stored_path(RESUMES, r["storedFileName"])
+    path = await asyncio.to_thread(stored_path, RESUMES, r["storedFileName"])
     if not path:
         raise ApiError(404, "Resume file is missing on the server.")
     return FileResponse(path, filename=r.get("resumeFileName") or "resume.pdf")

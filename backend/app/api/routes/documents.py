@@ -1,3 +1,4 @@
+import asyncio
 from pathlib import Path
 
 from fastapi import APIRouter, Depends, File, Form, UploadFile
@@ -9,7 +10,7 @@ from app.core.security import AdminUser, CurrentUser
 from app.core.utils import full_name, now_iso
 from app.db.store import store
 from app.repositories import core
-from app.services.uploads import DOCUMENTS, format_bytes, save_upload, stored_path
+from app.services.uploads import DOCUMENTS, delete_upload, format_bytes, save_upload, stored_path
 
 router = APIRouter(prefix="/documents", tags=["documents"])
 
@@ -74,7 +75,7 @@ async def download(doc_id: str, user: dict = CurrentUser):
     doc = store.documents.get(doc_id)
     if not doc or not _can_access(doc, user):
         raise ApiError(404, "Document record not found.")
-    path = stored_path(DOCUMENTS, doc.get("storedFileName"))
+    path = await asyncio.to_thread(stored_path, DOCUMENTS, doc.get("storedFileName"))
     if path:
         return FileResponse(path, filename=doc.get("fileName"), media_type=doc.get("fileType") or None)
     content = (
@@ -116,12 +117,7 @@ async def delete(doc_id: str, user: dict = CurrentUser):
         raise ApiError(404, "Document not found.")
     if not _can_access(doc, user):
         raise ApiError(403, "Unauthorized to delete this document.")
-    path = stored_path(DOCUMENTS, doc.get("storedFileName"))
-    if path:
-        try:
-            path.unlink()
-        except OSError:
-            pass
+    await asyncio.to_thread(delete_upload, DOCUMENTS, doc.get("storedFileName"))
     store.documents.pop(doc_id, None)
     core.log_audit(user, "DOCUMENT_DELETED", "DOCUMENTS", "Document", doc_id, {"title": doc.get("title")})
     return {"success": True, "message": "Document deleted successfully."}
