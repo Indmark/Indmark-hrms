@@ -71,7 +71,7 @@ async def create_employee(request: Request, body: dict = Depends(json_body), act
         "phone": body.get("phone") or "+91 98000 00000", "department": s(department).strip(), "designation": s(designation).strip(),
         "reportingManagerId": manager_id, "reportingManagerName": manager_name,
         "joiningDate": body.get("joiningDate") or today_utc(), "employmentType": body.get("employmentType") or "FULL_TIME",
-        "status": "PROBATION", "shift": body.get("shift") or "Standard General (09:00 - 18:00)",
+        "status": "PROBATION", "shift": body.get("shift") or "General Shift (09:00 - 18:00)",
         "location": s(body.get("location") or DEFAULT_WORK_LOCATION).strip(),
         "annualSalary": float(body["annualSalary"]) if body.get("annualSalary") not in (None, "") else 120000,
         "currentAddress": {"line": "Pending Employee Update", "city": "", "state": "", "country": "India", "postalCode": ""},

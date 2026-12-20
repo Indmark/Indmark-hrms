@@ -1,4 +1,6 @@
-# Indmark HRMS
+# VetanAI HRMS (Indmark Group)
+
+VetanAI is the AI-first HRMS platform; this repository is the Indmark Group deployment.
 
 ```
 Indmark-hrms/

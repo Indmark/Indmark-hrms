@@ -22,7 +22,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    PROJECT_NAME: str = "Indmark HRMS API"
+    PROJECT_NAME: str = "VetanAI HRMS API"
     VERSION: str = "2.0.0"
     APP_ENV: str = "development"  # development | production
     APP_URL: str = ""  # public URL of the frontend, used in e-mailed links
@@ -34,7 +34,7 @@ class Settings(BaseSettings):
 
     # Storage: data/hrms_store.json always; MongoDB too when MONGODB_URI is set
     MONGODB_URI: str = ""
-    MONGODB_DB_NAME: str = "zenith_hrms"
+    MONGODB_DB_NAME: str = "indmark-hrms"
     DATA_DIR: Path = BACKEND_DIR / "data"
     UPLOADS_DIR: Path = BACKEND_DIR / "uploads"
 

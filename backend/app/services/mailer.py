@@ -22,7 +22,7 @@ import httpx
 from app.core.config import settings
 from app.core.utils import now_iso, now_ms, rand_int
 
-DEFAULT_FROM = "Anusyuti HR <noreply@mantriaiprojects.com>"
+DEFAULT_FROM = "VetanAI HR <noreply@mantriaiprojects.com>"
 
 
 @dataclass
@@ -215,7 +215,7 @@ async def send_mail(mail: Mail) -> dict:
 
 # ------------------------------------------------------------------ templates
 def _company() -> str:
-    return settings.COMPANY_NAME or "Anusyuti"
+    return settings.COMPANY_NAME or "Indmark Group"
 
 
 def esc(v) -> str:

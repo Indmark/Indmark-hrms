@@ -103,23 +103,23 @@ export const TaxPage: React.FC = () => {
   // Form state
   const [regime, setRegime] = useState<'NEW' | 'OLD'>('NEW');
   const [sec80C, setSec80C] = useState({
-    epf: 9360,
-    ppf: 50000,
-    elss: 40000,
-    lifeInsurance: 25000,
-    taxSaverFD: 25640,
+    epf: 0,
+    ppf: 0,
+    elss: 0,
+    lifeInsurance: 0,
+    taxSaverFD: 0,
   });
   const [sec80D, setSec80D] = useState({
-    selfSpouseChildren: 25000,
-    parents: 50000,
+    selfSpouseChildren: 0,
+    parents: 0,
   });
   const [hra, setHra] = useState({
-    annualRentPaid: 36000,
-    landlordPan: 'LLPAN9821X',
-    landlordName: 'Robert Vance Realty LLC',
+    annualRentPaid: 0,
+    landlordPan: '',
+    landlordName: '',
     cityType: 'METRO' as 'METRO' | 'NON_METRO',
   });
-  const [nps, setNps] = useState(50000);
+  const [nps, setNps] = useState(0);
   const [homeLoan, setHomeLoan] = useState(0);
   const [annualCtc, setAnnualCtc] = useState(0);
   const [form24QData, setForm24QData] = useState<Form24QData | null>(null);
@@ -871,7 +871,8 @@ export const TaxPage: React.FC = () => {
               <div className="bg-slate-50 p-3 font-bold border-b border-slate-200">
                 PART A - Summary of Challan Deposits (Form 24Q Q4)
               </div>
-              <table className="w-full text-left">
+              <div className="overflow-x-auto">
+              <table className="w-full min-w-[560px] text-left">
                 <thead className="bg-slate-50 text-[10px] uppercase text-slate-400 border-b border-slate-200">
                   <tr>
                     <th className="py-2 px-3">Challan Deposit Date</th>
@@ -893,6 +894,7 @@ export const TaxPage: React.FC = () => {
                   ))}
                 </tbody>
               </table>
+              </div>
             </div>
           </div>
         </div>

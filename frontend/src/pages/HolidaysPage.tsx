@@ -25,7 +25,7 @@ export const HolidaysPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs">
         <h1 className="text-2xl font-bold tracking-tight text-white">
           Official Company Public Holidays (2026 Calendar)
         </h1>

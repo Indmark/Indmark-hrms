@@ -97,7 +97,7 @@ async def complete(body: dict = Depends(json_body), user: dict = CurrentUser):
     onb.sync_docs_to_repository({**sub, "documents": docs}, "PENDING")
     core.update_user(user["_id"], {"onboardingCompleted": True, "onboardingStep": onb.TOTAL_STEPS})
     core.log_audit(user, "ONBOARDING_SUBMITTED", "ONBOARDING", "OnboardingSubmission", sub["_id"], {"submittedAt": now, "documentCount": len(docs)})
-    return {"success": True, "message": "Onboarding submitted for HR verification. Welcome to Indmark HRMS!", "onboardingCompleted": True}
+    return {"success": True, "message": "Onboarding submitted for HR verification. Welcome to VetanAI HRMS!", "onboardingCompleted": True}
 
 
 @router.post("/employees")
@@ -133,7 +133,7 @@ async def create_onboarding_employee(request: Request, body: dict = Depends(json
         "personalEmail": "", "workEmail": email, "phone": "", "department": s(body["department"]).strip(),
         "designation": s(body["designation"]).strip(), "reportingManagerId": manager_id or None,
         "reportingManagerName": manager_name, "joiningDate": body["joiningDate"], "employmentType": employment_type,
-        "status": "PROBATION", "shift": "Standard General (09:00 - 18:00)", "location": s(body["location"]).strip(),
+        "status": "PROBATION", "shift": "General Shift (09:00 - 18:00)", "location": s(body["location"]).strip(),
     }
     emp = core.create_employee({k: v for k, v in emp_data.items() if v is not None})
     core.update_user(user["_id"], {"employeeId": emp["_id"]})

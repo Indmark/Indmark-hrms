@@ -51,7 +51,7 @@ const TAB_ALIASES: Record<string, string> = {
 
 /** Page titles shown in the navbar, keyed by canonical tab ID. */
 const SECTION_TITLES: Record<string, string> = {
-  dashboard: 'Anusyuti',
+  dashboard: 'VetanAI',
   employees: 'Employees Directory',
   employee_detail: 'Employee Profile',
   organization: 'Organization & Departments',
@@ -150,7 +150,7 @@ function MainApp() {
             A
           </div>
           <p className="text-xs font-semibold text-slate-500 font-mono">
-            Initializing Anusyuti...
+            Initializing VetanAI...
           </p>
         </div>
       </div>

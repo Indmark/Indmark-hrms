@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { Role } from '../types/auth';
-import { AnusyutiLogo } from '../components/common/anusyuti_logo';
+import { VetanAILogo } from '../components/common/vetanai_logo';
 
 interface SignupPageProps {
   onSuccess: () => void;
@@ -37,13 +37,13 @@ export const SignupPage: React.FC<SignupPageProps> = ({ onSuccess, onNavigateToL
     <div className="min-h-screen bg-slate-100 flex flex-col justify-center py-12 sm:px-6 lg:px-8 font-sans">
       <div className="sm:mx-auto sm:w-full sm:max-w-md text-center">
         <div className="inline-flex items-center justify-center px-6 py-4 rounded-2xl bg-white shadow-xl border border-slate-200/90 mx-auto transition-transform hover:scale-[1.02]">
-          <AnusyutiLogo size="lg" variant="horizontal" />
+          <VetanAILogo size="xl" variant="full" />
         </div>
         <h2 className="mt-4 text-xl font-bold tracking-tight text-slate-900">
           Create Employee Account
         </h2>
         <p className="mt-1 text-xs text-slate-500">
-          Register to join the Anusyuti platform
+          Register to join VetanAI
         </p>
       </div>
 

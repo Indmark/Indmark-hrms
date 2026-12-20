@@ -313,7 +313,7 @@ async def ai_chat(body: dict = Depends(json_body), user: dict = CurrentUser):
         f"Title: {p.get('title')}\nCategory: {p.get('category')}\nSummary: {p.get('summary')}\nContent/Details: {p.get('summary') or p.get('title')}\n---"
         for p in store.policies.values()
     )
-    full_prompt = f"""You are the Indmark HR Assistant for Indmark HRMS.
+    full_prompt = f"""You are the VetanAI HR Assistant for Indmark Group, running on VetanAI HRMS.
 Here is the complete list of official company policies currently registered in the organization:
 {context or 'No company policies uploaded yet.'}
 

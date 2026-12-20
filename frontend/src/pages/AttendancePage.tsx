@@ -326,7 +326,7 @@ export const AttendancePage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Top Banner */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Attendance & Overtime Management
@@ -336,7 +336,7 @@ export const AttendancePage: React.FC = () => {
         <div className="flex items-center gap-2">
           <button
             onClick={fetchAttendance}
-            className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-semibold transition border border-[#039583]"
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-semibold transition border border-[#f75f00]"
           >
             Refresh Timesheet
           </button>
@@ -389,7 +389,7 @@ export const AttendancePage: React.FC = () => {
             <p className="text-xs text-slate-400">
               Expected Shift:{' '}
               <span className="text-slate-200 font-semibold">
-                Standard 09:00 - 18:00 (8h + 1h break)
+                {todayRecord?.shiftName || user?.employee?.shift || 'Not assigned'}
               </span>
             </p>
           </div>

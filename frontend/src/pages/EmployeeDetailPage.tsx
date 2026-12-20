@@ -48,6 +48,19 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
   const [empDocs, setEmpDocs] = useState<DocumentItem[]>([]);
   const [empLifecycle, setEmpLifecycle] = useState<LifecycleEvent[]>([]);
   const [empAttendance, setEmpAttendance] = useState<AttendanceRecord[]>([]);
+
+  // Attendance tab figures, from this employee's own punches.
+  const attendanceStats = (() => {
+    const worked = empAttendance.filter((r) => r.checkInTime && (r.totalMinutesWorked || 0) > 0);
+    const avg = worked.length ? worked.reduce((a, r) => a + (r.totalMinutesWorked || 0), 0) / worked.length : 0;
+    const extra = empAttendance.reduce((a, r) => a + (Number(r.extraDayCredit) || 0), 0);
+    const punched = empAttendance.filter((r) => r.status === 'PRESENT' || r.status === 'LATE');
+    return {
+      avgWorked: worked.length ? `${Math.floor(avg / 60)}h ${String(Math.round(avg % 60)).padStart(2, '0')}m` : '—',
+      extraDays: extra > 0 ? `+${extra} day${extra === 1 ? '' : 's'}` : 'None',
+      onTime: punched.length ? `${((punched.filter((r) => r.status === 'PRESENT').length / punched.length) * 100).toFixed(1)}%` : '—',
+    };
+  })();
   const [shiftOptions, setShiftOptions] = useState<Shift[]>([]);
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<
@@ -479,19 +492,19 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4">
             <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
               <span className="text-[10px] uppercase font-bold text-slate-400">Scheduled Daily Shift</span>
-              <p className="text-sm font-bold text-slate-900 mt-1 font-mono">8h 00m</p>
+              <p className="text-sm font-bold text-slate-900 mt-1 font-mono">{employee.shift || 'Not assigned'}</p>
             </div>
             <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
               <span className="text-[10px] uppercase font-bold text-slate-400">Avg. Daily Attendance</span>
-              <p className="text-sm font-bold text-slate-900 mt-1 font-mono">8h 45m</p>
+              <p className="text-sm font-bold text-slate-900 mt-1 font-mono">{attendanceStats.avgWorked}</p>
             </div>
             <div className="p-4 bg-indigo-50/60 rounded-xl border border-indigo-200">
-              <span className="text-[10px] uppercase font-bold text-indigo-700">Extra Days Earned (Sep)</span>
-              <p className="text-sm font-bold text-indigo-900 mt-1 font-mono">+2.5 days</p>
+              <span className="text-[10px] uppercase font-bold text-indigo-700">Extra Days Earned</span>
+              <p className="text-sm font-bold text-indigo-900 mt-1 font-mono">{attendanceStats.extraDays}</p>
             </div>
             <div className="p-4 bg-slate-50 rounded-xl border border-slate-200">
-              <span className="text-[10px] uppercase font-bold text-slate-400">Attendance Reliability</span>
-              <p className="text-sm font-bold text-emerald-700 mt-1 font-mono">98.5%</p>
+              <span className="text-[10px] uppercase font-bold text-slate-400">On-Time Rate</span>
+              <p className="text-sm font-bold text-emerald-700 mt-1 font-mono">{attendanceStats.onTime}</p>
             </div>
           </div>
 
@@ -710,7 +723,7 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
               <div className="border-l-2 border-slate-200 ml-3 pl-4 space-y-4 text-xs">
                 <div>
                   <span className="font-mono text-[10px] text-slate-400">{employee.joiningDate}</span>
-                  <p className="font-bold text-slate-900">Joined Anusyuti</p>
+                  <p className="font-bold text-slate-900">Joined Indmark Group</p>
                   <p className="text-[11px] text-slate-500">Initial appointment as {employee.designation}</p>
                 </div>
               </div>
@@ -730,7 +743,7 @@ export const EmployeeDetailPage: React.FC<EmployeeDetailPageProps> = ({ employee
                 ))}
                 <div>
                   <span className="font-mono text-[10px] text-slate-400">{employee.joiningDate}</span>
-                  <p className="font-bold text-slate-900">Joined Anusyuti</p>
+                  <p className="font-bold text-slate-900">Joined Indmark Group</p>
                   <p className="text-[11px] text-slate-500">Initial appointment as {employee.designation}</p>
                 </div>
               </div>

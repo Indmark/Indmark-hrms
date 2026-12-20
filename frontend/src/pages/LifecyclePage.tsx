@@ -173,7 +173,7 @@ export const LifecyclePage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Top Banner */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Employee Lifecycle
@@ -184,7 +184,7 @@ export const LifecyclePage: React.FC = () => {
           <div className="flex items-center gap-2.5">
             <button
               onClick={() => setIsModalOpen(true)}
-              className="px-4 py-2.5 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-semibold flex items-center gap-2 transition shadow-xs border border-[#039583]"
+              className="px-4 py-2.5 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-semibold flex items-center gap-2 transition shadow-xs border border-[#f75f00]"
             >
               <Plus className="w-4 h-4" />
               Initiate Lifecycle Action

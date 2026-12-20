@@ -1,5 +1,5 @@
 """
-Indmark HRMS API (FastAPI).
+VetanAI HRMS API (FastAPI) for Indmark Group.
 
 Run from the backend folder:  uvicorn app.main:app --reload --port 8000
 On Vercel the same app runs as a serverless function (see api/index.py at the repository root).

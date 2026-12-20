@@ -494,7 +494,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
           </span>
         </div>
 
-        <div className="grid grid-cols-3 gap-3 my-4 p-3 bg-slate-50/80 rounded-xl border border-slate-200/60 text-center">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 my-4 p-3 bg-slate-50/80 rounded-xl border border-slate-200/60 text-center">
           <div>
             <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block">
               Accrued Liability
@@ -584,7 +584,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
 
       {role === 'ADMIN' && (
         <div className="space-y-6">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+          <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 sm:gap-4">
             <div
               onClick={() => onNavigateTab('employees')}
               className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-slate-400 hover:shadow-sm transition"
@@ -659,7 +659,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
             {/* Link to the confidential dashboards */}
             <div
               onClick={() => onNavigateTab('reports')}
-              className="bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-rose-300 hover:shadow-sm transition"
+              className="col-span-2 lg:col-span-1 bg-white p-5 rounded-xl border border-slate-200 shadow-xs cursor-pointer hover:border-rose-300 hover:shadow-sm transition"
             >
               <div className="flex items-center justify-between text-slate-500">
                 <span className="text-xs font-semibold">Confidential Dashboards</span>
@@ -901,7 +901,7 @@ export const DashboardPage: React.FC<DashboardPageProps> = ({ onNavigateTab }) =
             </div>
 
             {/* Quick Summary Metrics Strip */}
-            <div className="grid grid-cols-4 divide-x divide-slate-100 bg-white border-b border-slate-200 text-center p-3 text-xs">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-3 sm:divide-x divide-slate-100 bg-white border-b border-slate-200 text-center p-3 text-xs">
               <div>
                 <span className="text-[10px] uppercase font-bold text-slate-400 block">Total Provision</span>
                 <span className="text-sm font-black text-slate-900 font-mono mt-0.5 block">

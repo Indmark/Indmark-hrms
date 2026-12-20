@@ -196,7 +196,7 @@ export const ShiftsPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Top Banner */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Work Shifts & Rosters
@@ -206,7 +206,7 @@ export const ShiftsPage: React.FC = () => {
         <div className="flex items-center gap-2.5">
           <button
             onClick={fetchShifts}
-            className="p-2.5 bg-[#012a52] hover:bg-[#023b77] text-white rounded-xl transition cursor-pointer border border-[#039583]/50"
+            className="p-2.5 bg-[#00123f] hover:bg-[#001c5d] text-white rounded-xl transition cursor-pointer border border-[#f75f00]/50"
             title="Refresh shifts"
           >
             <RotateCcw className="w-4 h-4" />
@@ -215,7 +215,7 @@ export const ShiftsPage: React.FC = () => {
           {canManageShifts && (
             <button
               onClick={handleOpenCreateModal}
-              className="px-4 py-2.5 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-semibold flex items-center gap-2 transition shadow-xs cursor-pointer border border-[#039583]"
+              className="px-4 py-2.5 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-semibold flex items-center gap-2 transition shadow-xs cursor-pointer border border-[#f75f00]"
             >
               <Plus className="w-4 h-4" />
               Configure New Shift
@@ -551,7 +551,7 @@ export const ShiftsPage: React.FC = () => {
                 </div>
               </div>
 
-              <div className="grid grid-cols-3 gap-3">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                 <div>
                   <label className="block font-semibold text-slate-700 mb-1">Expected Hours</label>
                   <input

@@ -204,7 +204,7 @@ export const PoliciesPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Company Policies & Employee Handbooks
@@ -239,15 +239,15 @@ export const PoliciesPage: React.FC = () => {
                 setFormError(null);
                 setShowCreateForm(true);
               }}
-              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#039583] hover:bg-[#023b77] text-white font-semibold text-xs shadow-sm transition-all border border-[#039583]"
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#ea580c] hover:bg-[#001c5d] text-white font-semibold text-xs shadow-sm transition-all border border-[#f75f00]"
             >
               <Plus className="w-4 h-4" />
               Create Policy
             </button>
           </div>
         )}
-        <div className="flex items-center gap-3 bg-[#012a52] border border-[#039583]/50 p-3 rounded-2xl">
-          <div className="w-10 h-10 rounded-xl bg-[#039583] text-white flex items-center justify-center font-black">
+        <div className="flex items-center gap-3 bg-[#00123f] border border-[#f75f00]/50 p-3 rounded-2xl">
+          <div className="w-10 h-10 rounded-xl bg-[#ea580c] text-white flex items-center justify-center font-black">
             {complianceRate}%
           </div>
           <div>

@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+/* VetanAI brand: the Tailwind indigo scale is re-pointed at the logo navy (#001c5d),
+   so every indigo-* accent in the app uses the brand colour. */
+@theme {
+  --color-indigo-50: #eef2fb;
+  --color-indigo-100: #dce3f5;
+  --color-indigo-200: #b9c6ea;
+  --color-indigo-300: #8ca0d8;
+  --color-indigo-400: #5a75bf;
+  --color-indigo-500: #33519f;
+  --color-indigo-600: #1d3a87;
+  --color-indigo-700: #142e72;
+  --color-indigo-800: #0c2466;
+  --color-indigo-900: #001c5d;
+  --color-indigo-950: #00123f;
+}
+
 @layer base {
   body {
     font-family: 'Plus Jakarta Sans', sans-serif;
@@ -12,17 +28,17 @@
 }
 
 .bg-brand-gradient {
-  background: linear-gradient(135deg, #023b77 0%, #039583 100%);
+  background: linear-gradient(135deg, #001c5d 0%, #1d3a87 100%);
 }
 
 .text-brand-gradient {
-  background: linear-gradient(135deg, #023b77 0%, #039583 100%);
+  background: linear-gradient(135deg, #001c5d 0%, #1d3a87 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
 .border-brand-gradient {
-  border-image: linear-gradient(135deg, #023b77, #039583) 1;
+  border-image: linear-gradient(135deg, #001c5d, #f75f00) 1;
 }
 
 @layer utilities {

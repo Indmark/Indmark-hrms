@@ -20,7 +20,34 @@ export const BaseLayout: React.FC<BaseLayoutProps> = ({
 }) => {
   const [isChatOpen, setIsChatOpen] = useState(false);
   const [isNotificationsOpen, setIsNotificationsOpen] = useState(false);
-  const [isSidebarOpen, setIsSidebarOpen] = useState(true);
+  // Desktop: collapsed icon rail, remembered between visits. Mobile: right-hand drawer.
+  const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(
+    () => typeof window !== 'undefined' && window.localStorage.getItem('vetanai_sidebar_collapsed') === '1'
+  );
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  const toggleCollapsed = () =>
+    setIsSidebarCollapsed((prev) => {
+      window.localStorage.setItem('vetanai_sidebar_collapsed', prev ? '0' : '1');
+      return !prev;
+    });
+
+  // Mobile drawer: Esc closes it, the page behind does not scroll, and it closes if the screen becomes desktop-wide.
+  useEffect(() => {
+    if (!isMobileMenuOpen) return;
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setIsMobileMenuOpen(false);
+    const desktop = window.matchMedia('(min-width: 1024px)');
+    const onWide = () => desktop.matches && setIsMobileMenuOpen(false);
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKey);
+    desktop.addEventListener('change', onWide);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKey);
+      desktop.removeEventListener('change', onWide);
+    };
+  }, [isMobileMenuOpen]);
   const [unreadCount, setUnreadCount] = useState(0);
 
   // Unread badge on the bell: refreshed on load and whenever the drawer is closed.
@@ -37,14 +64,23 @@ export const BaseLayout: React.FC<BaseLayoutProps> = ({
         onOpenNotifications={() => setIsNotificationsOpen(true)}
         unreadCount={unreadCount}
         currentSectionTitle={sectionTitle}
-        isSidebarOpen={isSidebarOpen}
-        onToggleSidebar={() => setIsSidebarOpen(!isSidebarOpen)}
+        isSidebarCollapsed={isSidebarCollapsed}
+        onToggleSidebar={toggleCollapsed}
+        isMobileMenuOpen={isMobileMenuOpen}
+        onOpenMobileMenu={() => setIsMobileMenuOpen(true)}
       />
 
       <div className="flex-1 flex min-h-[calc(100vh-4rem)]">
-        <Sidebar activeTab={activeTab} onSelectTab={onSelectTab} isOpen={isSidebarOpen} />
+        <Sidebar
+          activeTab={activeTab}
+          onSelectTab={onSelectTab}
+          collapsed={isSidebarCollapsed}
+          onToggleCollapsed={toggleCollapsed}
+          mobileOpen={isMobileMenuOpen}
+          onCloseMobile={() => setIsMobileMenuOpen(false)}
+        />
 
-        <main className="flex-1 p-6 md:p-8">
+        <main className="flex-1 min-w-0 p-3 sm:p-6 lg:p-8">
           <div className="max-w-7xl mx-auto">{children}</div>
         </main>
       </div>

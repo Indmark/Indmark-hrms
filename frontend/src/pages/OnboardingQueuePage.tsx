@@ -127,7 +127,7 @@ export const OnboardingQueuePage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header Banner */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Employee Onboarding Review Queue
@@ -137,7 +137,7 @@ export const OnboardingQueuePage: React.FC = () => {
         <div className="flex items-center gap-2">
           <button
             onClick={fetchQueue}
-            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-[#012a52] hover:bg-[#023b77] text-white rounded-xl text-xs font-semibold transition border border-[#039583]/50"
+            className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-[#00123f] hover:bg-[#001c5d] text-white rounded-xl text-xs font-semibold transition border border-[#f75f00]/50"
           >
             <RotateCcw className="w-3.5 h-3.5" />
             Refresh Queue

@@ -253,7 +253,7 @@ def check_in(employee_id: str, location: Optional[str] = None, ip: Optional[str]
     rec_id = f"att_{now_ms()}_{rand_int(1000)}"
     record = {
         "_id": rec_id, "employeeId": emp["_id"], "employeeName": full_name(emp), "employeeCode": emp.get("employeeCode"),
-        "department": emp.get("department"), "date": today, "shiftName": emp.get("shift") or "Standard Corporate Shift",
+        "department": emp.get("department"), "date": today, "shiftName": emp.get("shift") or "General Shift (09:00 - 18:00)",
         "shiftExpectedHours": 8, "checkInTime": now_time, "totalMinutesWorked": 0, "breakMinutes": 60,
         "effectiveWorkingHours": 0, "overtimeMinutes": 0, "overtimeHours": 0,
         "isNightShift": is_night_shift_by_name(emp.get("shift")), "extraDayCredit": 0, "extraPayTier": "NONE",

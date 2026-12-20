@@ -56,7 +56,7 @@ export const OrganizationPage: React.FC = () => {
         method: 'POST',
         body: JSON.stringify({
           managerEmployeeId: contactManagerModal.employeeId,
-          subject: contactSubject || `Inquiry regarding Indmark HRMS`,
+          subject: contactSubject || `Inquiry regarding VetanAI HRMS`,
           message: contactMessage,
         }),
       });
@@ -163,7 +163,7 @@ export const OrganizationPage: React.FC = () => {
         {/* Node Card */}
         {isThirdRowOrDeeper ? (
           /* Row 3+ Card: Only Employee Name (all other details removed) */
-          <div className="flex items-center justify-center px-3.5 py-3 rounded-xl border border-slate-200 bg-white shadow-2xs transition-all hover:shadow-md hover:border-[#039583] hover:bg-slate-50/80 w-full min-h-[46px] text-center">
+          <div className="flex items-center justify-center px-3.5 py-3 rounded-xl border border-slate-200 bg-white shadow-2xs transition-all hover:shadow-md hover:border-[#f75f00] hover:bg-slate-50/80 w-full min-h-[46px] text-center">
             <span className="font-semibold text-xs text-slate-900 text-center leading-snug break-words">
               {node.name}
             </span>
@@ -171,13 +171,13 @@ export const OrganizationPage: React.FC = () => {
         ) : (
           /* Row 1 & Row 2 Card: Full details without status / 'active' badge */
           <div
-            className={`flex items-center gap-3 p-3.5 rounded-xl border bg-white shadow-xs transition-all hover:shadow-md hover:border-[#039583] w-full max-w-sm ${
+            className={`flex items-center gap-3 p-3.5 rounded-xl border bg-white shadow-xs transition-all hover:shadow-md hover:border-[#f75f00] w-full max-w-sm ${
               level === 0
                 ? 'border-indigo-300 bg-gradient-to-r from-indigo-50/80 to-white shadow-sm ring-2 ring-indigo-500/20'
                 : 'border-slate-200'
             }`}
           >
-            <div className="w-9 h-9 rounded-full bg-[#023b77] text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">
+            <div className="w-9 h-9 rounded-full bg-[#001c5d] text-white font-bold text-xs flex items-center justify-center shrink-0 shadow-xs">
               {node.avatarInitials}
             </div>
             <div className="flex-1 min-w-0">
@@ -274,7 +274,7 @@ export const OrganizationPage: React.FC = () => {
                             {col.map((emp, empIdx) => (
                               <React.Fragment key={emp.employeeId}>
                                 {empIdx > 0 && <div className="w-0.5 h-3 bg-indigo-300 shrink-0" />}
-                                <div className="flex items-center justify-center px-3 py-2.5 rounded-xl border border-slate-200 bg-white shadow-2xs transition-all hover:shadow-md hover:border-[#039583] hover:bg-slate-50 w-full min-h-[44px] text-center">
+                                <div className="flex items-center justify-center px-3 py-2.5 rounded-xl border border-slate-200 bg-white shadow-2xs transition-all hover:shadow-md hover:border-[#f75f00] hover:bg-slate-50 w-full min-h-[44px] text-center">
                                   <span className="font-semibold text-xs text-slate-900 text-center leading-snug break-words">
                                     {emp.name}
                                   </span>
@@ -298,7 +298,7 @@ export const OrganizationPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Department and Organization Structure
@@ -308,7 +308,7 @@ export const OrganizationPage: React.FC = () => {
         {user?.role === 'ADMIN' && subTab === 'departments' && (
           <button
             onClick={() => setIsAddDeptOpen(true)}
-            className="flex items-center gap-2 px-4 py-2 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-bold transition-colors cursor-pointer shadow-xs border border-[#039583]"
+            className="flex items-center gap-2 px-4 py-2 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-bold transition-colors cursor-pointer shadow-xs border border-[#f75f00]"
           >
             <Plus className="w-4 h-4" />
             <span>Add Department</span>
@@ -318,7 +318,7 @@ export const OrganizationPage: React.FC = () => {
         {user?.role === 'ADMIN' && subTab === 'locations' && (
           <button
             onClick={() => setIsAddLocationOpen(true)}
-            className="flex items-center gap-2 px-4 py-2 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-bold transition-colors cursor-pointer shadow-xs border border-[#039583]"
+            className="flex items-center gap-2 px-4 py-2 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-bold transition-colors cursor-pointer shadow-xs border border-[#f75f00]"
           >
             <Plus className="w-4 h-4" />
             <span>Add Office Location</span>
@@ -327,11 +327,11 @@ export const OrganizationPage: React.FC = () => {
       </div>
 
       {/* Tabs */}
-      <div className="bg-white rounded-xl border border-slate-200 p-1.5 shadow-xs flex items-center gap-1">
+      <div className="bg-white rounded-xl border border-slate-200 p-1.5 shadow-xs flex items-center gap-1 overflow-x-auto no-scrollbar [&>button]:shrink-0 [&>button]:whitespace-nowrap">
         <button
           onClick={() => setSubTab('hierarchy')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-            subTab === 'hierarchy' ? 'bg-[#023b77] text-white' : 'text-slate-600 hover:bg-slate-100'
+            subTab === 'hierarchy' ? 'bg-[#001c5d] text-white' : 'text-slate-600 hover:bg-slate-100'
           }`}
         >
           <GitFork className="w-3.5 h-3.5" />
@@ -340,7 +340,7 @@ export const OrganizationPage: React.FC = () => {
         <button
           onClick={() => setSubTab('departments')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-            subTab === 'departments' ? 'bg-[#023b77] text-white' : 'text-slate-600 hover:bg-slate-100'
+            subTab === 'departments' ? 'bg-[#001c5d] text-white' : 'text-slate-600 hover:bg-slate-100'
           }`}
         >
           <Building2 className="w-3.5 h-3.5" />
@@ -349,7 +349,7 @@ export const OrganizationPage: React.FC = () => {
         <button
           onClick={() => setSubTab('designations')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-            subTab === 'designations' ? 'bg-[#023b77] text-white' : 'text-slate-600 hover:bg-slate-100'
+            subTab === 'designations' ? 'bg-[#001c5d] text-white' : 'text-slate-600 hover:bg-slate-100'
           }`}
         >
           <Briefcase className="w-3.5 h-3.5" />
@@ -358,7 +358,7 @@ export const OrganizationPage: React.FC = () => {
         <button
           onClick={() => setSubTab('locations')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-            subTab === 'locations' ? 'bg-[#023b77] text-white' : 'text-slate-600 hover:bg-slate-100'
+            subTab === 'locations' ? 'bg-[#001c5d] text-white' : 'text-slate-600 hover:bg-slate-100'
           }`}
         >
           <MapPin className="w-3.5 h-3.5" />
@@ -367,7 +367,7 @@ export const OrganizationPage: React.FC = () => {
         <button
           onClick={() => setSubTab('managers')}
           className={`flex items-center gap-2 px-4 py-2 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
-            subTab === 'managers' ? 'bg-[#023b77] text-white' : 'text-slate-600 hover:bg-slate-100'
+            subTab === 'managers' ? 'bg-[#001c5d] text-white' : 'text-slate-600 hover:bg-slate-100'
           }`}
         >
           <Users className="w-3.5 h-3.5" />
@@ -389,7 +389,16 @@ export const OrganizationPage: React.FC = () => {
           {loading ? (
             <p className="text-xs text-slate-500 py-8 text-center">Loading hierarchy structure...</p>
           ) : hierarchy ? (
-            <div className="py-4 space-y-3 w-full overflow-x-auto">
+            <div
+              className="py-4 space-y-3 w-full overflow-x-auto"
+              ref={(el) => {
+                // On narrow screens start at the centre of the chart, where the top of the tree is.
+                if (el && !el.dataset.centred) {
+                  el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+                  el.dataset.centred = '1';
+                }
+              }}
+            >
               <div className="min-w-[1020px] mx-auto pb-4">{renderTree(hierarchy)}</div>
             </div>
           ) : (
@@ -400,8 +409,8 @@ export const OrganizationPage: React.FC = () => {
 
       {/* Tab 2: Departments */}
       {subTab === 'departments' && (
-        <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
-          <table className="w-full text-left border-collapse text-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-x-auto">
+          <table className="w-full min-w-[560px] text-left border-collapse text-xs">
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
                 <th className="py-3 px-4">Department Name</th>
@@ -432,8 +441,8 @@ export const OrganizationPage: React.FC = () => {
 
       {/* Tab 3: Designations */}
       {subTab === 'designations' && (
-        <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
-          <table className="w-full text-left border-collapse text-xs">
+        <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-x-auto">
+          <table className="w-full min-w-[560px] text-left border-collapse text-xs">
             <thead>
               <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
                 <th className="py-3 px-4">Designation Title</th>
@@ -467,19 +476,19 @@ export const OrganizationPage: React.FC = () => {
                 key={loc._id}
                 className={`bg-white rounded-2xl border p-5 shadow-xs transition-all hover:shadow-md ${
                   loc.isHeadquarters
-                    ? 'border-[#039583]/50 ring-1 ring-[#039583]/30 bg-gradient-to-br from-teal-50/20 to-white'
+                    ? 'border-[#f75f00]/50 ring-1 ring-[#f75f00]/30 bg-gradient-to-br from-teal-50/20 to-white'
                     : 'border-slate-200'
                 }`}
               >
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex items-start gap-3">
-                    <div className="p-2.5 rounded-xl bg-teal-50 border border-teal-100 shrink-0 text-[#039583] mt-0.5">
-                      <MapPin className="w-5 h-5 text-[#039583]" />
+                    <div className="p-2.5 rounded-xl bg-teal-50 border border-teal-100 shrink-0 text-[#c2410c] mt-0.5">
+                      <MapPin className="w-5 h-5 text-[#c2410c]" />
                     </div>
                     <div>
                       <h3 className="text-sm font-bold text-slate-900 leading-snug">{loc.name}</h3>
                       {loc.companyName && (
-                        <p className="text-xs text-[#023b77] font-semibold mt-0.5">{loc.companyName}</p>
+                        <p className="text-xs text-[#001c5d] font-semibold mt-0.5">{loc.companyName}</p>
                       )}
                       {loc.street && (
                         <p className="text-xs text-slate-700 font-medium mt-1">
@@ -679,7 +688,7 @@ export const OrganizationPage: React.FC = () => {
                   id="isHeadquarters"
                   checked={locForm.isHeadquarters}
                   onChange={(e) => setLocForm({ ...locForm, isHeadquarters: e.target.checked })}
-                  className="rounded border-slate-300 text-[#039583] focus:ring-[#039583]"
+                  className="rounded border-slate-300 text-[#c2410c] focus:ring-[#f75f00]"
                 />
                 <label htmlFor="isHeadquarters" className="text-xs text-slate-700 font-medium cursor-pointer">
                   Set as Primary Head Office
@@ -726,10 +735,10 @@ export const OrganizationPage: React.FC = () => {
                 const isExpanded = !!expandedManagers[mgr.employeeId];
                 const teamCount = mgr.reports ? mgr.reports.length : 0;
                 return (
-                  <div key={mgr.employeeId} className="border border-slate-200 rounded-2xl p-5 bg-white shadow-xs hover:border-[#039583] transition-all space-y-4">
+                  <div key={mgr.employeeId} className="border border-slate-200 rounded-2xl p-5 bg-white shadow-xs hover:border-[#f75f00] transition-all space-y-4">
                     <div className="flex items-start justify-between gap-3">
                       <div className="flex items-center gap-3.5 cursor-pointer flex-1" onClick={() => setExpandedManagers(prev => ({ ...prev, [mgr.employeeId]: !prev[mgr.employeeId] }))}>
-                        <div className="w-11 h-11 rounded-full bg-[#023b77] text-white font-bold text-sm flex items-center justify-center shrink-0 shadow-sm">
+                        <div className="w-11 h-11 rounded-full bg-[#001c5d] text-white font-bold text-sm flex items-center justify-center shrink-0 shadow-sm">
                           {mgr.avatarInitials}
                         </div>
                         <div>
@@ -746,7 +755,7 @@ export const OrganizationPage: React.FC = () => {
 
                       <button
                         onClick={() => setContactManagerModal(mgr)}
-                        className="px-3 py-1.5 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-semibold transition-colors shadow-xs cursor-pointer flex items-center gap-1.5 shrink-0"
+                        className="px-3 py-1.5 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-semibold transition-colors shadow-xs cursor-pointer flex items-center gap-1.5 shrink-0"
                         title="Send email message to manager"
                       >
                         <Users className="w-3.5 h-3.5" />
@@ -758,7 +767,7 @@ export const OrganizationPage: React.FC = () => {
                     <div className="pt-2 border-t border-slate-100 flex items-center justify-between">
                       <button
                         onClick={() => setExpandedManagers(prev => ({ ...prev, [mgr.employeeId]: !prev[mgr.employeeId] }))}
-                        className="text-xs font-semibold text-[#023b77] hover:underline flex items-center gap-1 cursor-pointer"
+                        className="text-xs font-semibold text-[#001c5d] hover:underline flex items-center gap-1 cursor-pointer"
                       >
                         <span>{isExpanded ? 'Hide Team Members' : 'Show Team Members'}</span>
                         <ChevronRight className={`w-3.5 h-3.5 transition-transform ${isExpanded ? 'rotate-90' : ''}`} />
@@ -827,7 +836,7 @@ export const OrganizationPage: React.FC = () => {
                   value={contactSubject}
                   onChange={(e) => setContactSubject(e.target.value)}
                   placeholder="e.g. Project Update / Leave Query"
-                  className="w-full text-xs p-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#023b77]"
+                  className="w-full text-xs p-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#001c5d]"
                 />
               </div>
 
@@ -839,7 +848,7 @@ export const OrganizationPage: React.FC = () => {
                   value={contactMessage}
                   onChange={(e) => setContactMessage(e.target.value)}
                   placeholder="Write your message here..."
-                  className="w-full text-xs p-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#023b77]"
+                  className="w-full text-xs p-2.5 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#001c5d]"
                 />
               </div>
 
@@ -860,7 +869,7 @@ export const OrganizationPage: React.FC = () => {
                 <button
                   type="submit"
                   disabled={isSendingContact}
-                  className="px-5 py-2 rounded-xl bg-[#023b77] hover:bg-[#039583] text-white text-xs font-bold transition-colors cursor-pointer shadow-xs disabled:opacity-50"
+                  className="px-5 py-2 rounded-xl bg-[#001c5d] hover:bg-[#ea580c] text-white text-xs font-bold transition-colors cursor-pointer shadow-xs disabled:opacity-50"
                 >
                   {isSendingContact ? 'Sending Email...' : 'Send Message'}
                 </button>

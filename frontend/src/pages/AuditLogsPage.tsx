@@ -26,8 +26,8 @@ export const AuditLogsPage: React.FC = () => {
     const fetchLogs = async () => {
       setLoading(true);
       try {
-        const res = await request<{ auditLogs: AuditLog[] }>('/audit-logs');
-        setLogs(res.auditLogs);
+        const res = await request<{ logs?: AuditLog[] }>('/audit-logs');
+        setLogs(res.logs ?? []);
       } catch (err) {
         console.error('Failed to load audit logs', err);
       } finally {

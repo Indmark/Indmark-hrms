@@ -158,13 +158,13 @@ async def contact_manager(body: dict = Depends(json_body), user: dict = CurrentU
     try:
         result = await send_mail(Mail(
             to=s(manager_email),
-            subject=body.get("subject") or f"Inquiry regarding Indmark HRMS from {sender}",
+            subject=body.get("subject") or f"Inquiry regarding VetanAI HRMS from {sender}",
             html=(
                 '<div style="font-family:sans-serif;padding:20px;border:1px solid #e2e8f0;border-radius:12px;">'
                 f'<h2 style="color:#023b77;margin-top:0;">Message for {esc(to_name)}</h2>'
                 f"<p>{esc(message).replace(chr(10), '<br/>')}</p>"
                 '<hr style="border:none;border-top:1px solid #e2e8f0;margin:16px 0;" />'
-                f'<p style="font-size:12px;color:#64748b;">Sent via Indmark HRMS by {esc(sender)} ({esc(user["email"])})</p></div>'
+                f'<p style="font-size:12px;color:#64748b;">Sent via VetanAI HRMS by {esc(sender)} ({esc(user["email"])})</p></div>'
             ),
             text=f"Message for {to_name}:\n\n{message}\n\nSent by {sender} ({user['email']})",
         ))

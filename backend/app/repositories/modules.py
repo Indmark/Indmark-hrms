@@ -587,7 +587,7 @@ def preview_letter_template(tmpl_id: str, employee_id: Optional[str] = None, org
         "{{department}}": emp.get("department") if emp else "Engineering",
         "{{designation}}": emp.get("designation") if emp else "Software Engineer",
         "{{joining_date}}": emp.get("joiningDate") if emp else today_utc(),
-        "{{company_name}}": org.get("name") if org else "Anusyuti",
+        "{{company_name}}": org.get("name") if org else "Indmark Group",
         "{{company_address}}": f"{address['street']}, {address['city']}, {address['state']} {address['zipCode']}" if org and address else "Global HQ",
         "{{salary}}": f"₹{_en_number(emp.get('salary') or 1200000)}" if emp else "₹12,00,000",
     }

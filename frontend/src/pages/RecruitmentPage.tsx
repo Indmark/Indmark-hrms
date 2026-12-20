@@ -419,7 +419,7 @@ export const RecruitmentPage: React.FC = () => {
           <div className="mt-2 space-y-1">
             {cand.interviewFeedbacks.map((fb: any, idx: number) => (
               <p key={idx} className="text-[11px] text-slate-700 bg-white p-2 rounded-lg border border-slate-200">
-                <span className="font-bold text-[#023b77]">{fb.round === 'TECHNICAL_INTERVIEW' ? 'Technical Feedback' : 'HR Feedback'}:</span> {fb.comments} (Rating: {fb.rating}/5, Recommendation: <span className="font-semibold">{fb.recommendation === 'NEXT_ROUND' ? 'Next Round / Pass' : 'Reject'}</span>)
+                <span className="font-bold text-[#001c5d]">{fb.round === 'TECHNICAL_INTERVIEW' ? 'Technical Feedback' : 'HR Feedback'}:</span> {fb.comments} (Rating: {fb.rating}/5, Recommendation: <span className="font-semibold">{fb.recommendation === 'NEXT_ROUND' ? 'Next Round / Pass' : 'Reject'}</span>)
               </p>
             ))}
           </div>
@@ -513,7 +513,7 @@ export const RecruitmentPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Recruitment, Jobs & Candidate Pipeline
@@ -522,7 +522,7 @@ export const RecruitmentPage: React.FC = () => {
         </div>
         <button
           onClick={openReferForm}
-          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#039583] hover:bg-[#023b77] text-white font-semibold text-xs shadow-sm transition-all shrink-0 border border-[#039583] cursor-pointer"
+          className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#ea580c] hover:bg-[#001c5d] text-white font-semibold text-xs shadow-sm transition-all shrink-0 border border-[#f75f00] cursor-pointer"
         >
           <UserPlus className="w-4 h-4" />
           Refer a Candidate

@@ -625,7 +625,7 @@ export const AttendanceCalendarWidget: React.FC<AttendanceCalendarWidgetProps> =
                           </span>
                         </div>
                         <div className="text-[11px] text-slate-500 flex items-center justify-between">
-                          <span>Shift: {rec.shiftName || 'Standard 09:00 - 18:00'}</span>
+                          <span>Shift: {rec.shiftName || 'Not recorded'}</span>
                           <span className="font-mono">{rec.department}</span>
                         </div>
                         {rec.isRegularized && (

@@ -52,7 +52,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onSelectEmployee }
     reportingManagerId: '',
     joiningDate: new Date().toISOString().split('T')[0],
     employmentType: 'FULL_TIME' as const,
-    shift: 'Standard General (09:00 - 18:00)',
+    shift: 'General Shift (09:00 - 18:00)',
     location: 'Unit 1 Cable Tray, Bhosari',
     annualSalary: 1200000,
   });
@@ -110,7 +110,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onSelectEmployee }
         reportingManagerId: '',
         joiningDate: new Date().toISOString().split('T')[0],
         employmentType: 'FULL_TIME',
-        shift: 'Standard General (09:00 - 18:00)',
+        shift: 'General Shift (09:00 - 18:00)',
         location: locations[0]?.name || 'Unit 1 Cable Tray, Bhosari',
         annualSalary: 1200000,
       });
@@ -170,7 +170,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onSelectEmployee }
   return (
     <div className="space-y-6">
       {/* Header with Title and Role-scoped actions */}
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             {false ? 'My Team Directory' : 'Employees Management'}
@@ -181,7 +181,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onSelectEmployee }
         {(user?.role === 'ADMIN') && (
           <button
             onClick={() => setIsAddModalOpen(true)}
-            className="flex items-center gap-2 px-4 py-2.5 bg-[#039583] hover:bg-[#023b77] text-white rounded-xl text-xs font-bold transition-colors cursor-pointer shadow-xs whitespace-nowrap border border-[#039583]"
+            className="flex items-center gap-2 px-4 py-2.5 bg-[#ea580c] hover:bg-[#001c5d] text-white rounded-xl text-xs font-bold transition-colors cursor-pointer shadow-xs whitespace-nowrap border border-[#f75f00]"
           >
             <Plus className="w-4 h-4" />
             <span>Add New Employee</span>
@@ -299,7 +299,54 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onSelectEmployee }
             </p>
           </div>
         ) : (
-          <div className="overflow-x-auto">
+          <>
+          {/* Phones: one card per employee */}
+          <ul className="md:hidden divide-y divide-slate-100">
+            {employees.map((emp) => (
+              <li key={emp._id}>
+                <button
+                  type="button"
+                  onClick={() => onSelectEmployee(emp._id)}
+                  className="w-full text-left p-4 flex items-start gap-3 active:bg-slate-50 cursor-pointer"
+                >
+                  <div className="w-10 h-10 rounded-full bg-slate-200 text-slate-700 font-bold text-xs flex items-center justify-center shrink-0">
+                    {emp.firstName[0]}
+                    {emp.lastName[0]}
+                  </div>
+                  <div className="min-w-0 flex-1">
+                    <div className="flex items-start justify-between gap-2">
+                      <p className="font-bold text-sm text-slate-900 truncate">
+                        {emp.firstName} {emp.lastName}
+                      </p>
+                      <div className="shrink-0">{getStatusBadge(emp.status)}</div>
+                    </div>
+                    <p className="text-xs text-slate-700 mt-0.5 truncate">
+                      {emp.designation} · {emp.department}
+                    </p>
+                    <p className="text-[11px] text-slate-500 mt-0.5 truncate">
+                      <span className="font-mono">{emp.employeeCode}</span> · {emp.location}
+                    </p>
+                    {emp.shift && <p className="text-[11px] text-slate-400 font-mono truncate">{emp.shift}</p>}
+                  </div>
+                </button>
+                {user?.role === 'ADMIN' && (
+                  <div className="px-4 pb-3 -mt-1 flex justify-end">
+                    <button
+                      onClick={() => handleDeactivate(emp._id, emp.status)}
+                      className={`px-2.5 py-1.5 text-[11px] font-medium rounded transition-colors cursor-pointer ${
+                        emp.status === 'ACTIVE' ? 'text-rose-600 hover:bg-rose-50' : 'text-emerald-600 hover:bg-emerald-50'
+                      }`}
+                    >
+                      {emp.status === 'ACTIVE' ? 'Deactivate' : 'Activate'}
+                    </button>
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
+
+          {/* Tablets and desktop: full table */}
+          <div className="hidden md:block overflow-x-auto">
             <table className="w-full text-left border-collapse">
               <thead>
                 <tr className="border-b border-slate-200 bg-slate-50 text-[11px] font-bold text-slate-500 uppercase tracking-wider">
@@ -388,6 +435,7 @@ export const EmployeesPage: React.FC<EmployeesPageProps> = ({ onSelectEmployee }
               </tbody>
             </table>
           </div>
+          </>
         )}
       </div>
 

@@ -300,7 +300,7 @@ export const PoshPage: React.FC = () => {
                 <span className="text-xs font-bold uppercase tracking-wider text-slate-400">
                   Statutory 90-Day Inquiry Progression
                 </span>
-                <div className="grid grid-cols-6 gap-1 bg-slate-100 p-1.5 rounded-xl text-center">
+                <div className="grid grid-cols-3 sm:grid-cols-6 gap-1 bg-slate-100 p-1.5 rounded-xl text-center">
                   {stagesOrder.map((st, i) => {
                     const currentIndex = stagesOrder.indexOf(selectedCase.stage);
                     const isDone = i <= currentIndex;

@@ -117,7 +117,7 @@ async def signup(body: dict = Depends(json_body)):
         "employeeCode": f"ZEN-{100 + rand_int(900)}", "firstName": user["firstName"], "lastName": user["lastName"],
         "gender": "Unspecified", "dob": "1995-01-01", "bloodGroup": "Unspecified", "personalEmail": clean, "workEmail": clean,
         "phone": "", "department": "Engineering & Technology", "designation": "Associate Engineer", "joiningDate": today_utc(),
-        "employmentType": "FULL_TIME", "status": "PROBATION", "shift": "Standard General (09:00 - 18:00)",
+        "employmentType": "FULL_TIME", "status": "PROBATION", "shift": "General Shift (09:00 - 18:00)",
         "location": DEFAULT_WORK_LOCATION,
     }
     user = core.update_user(user["_id"], {"employeeId": emp_id})

@@ -23,7 +23,7 @@ export const ChatbotDrawer: React.FC<ChatbotDrawerProps> = ({ isOpen, onToggle, 
     {
       id: 'welcome',
       sender: 'assistant',
-      text: `Hello ${user?.firstName || 'there'}! I am your Anusyuti HR Assistant. I can help answer questions regarding company policies, leave guidelines, working hours, benefits, and HR procedures. Note that all queries respect your ${user?.role || 'EMPLOYEE'} permissions.`,
+      text: `Hello ${user?.firstName || 'there'}! I am your VetanAI HR Assistant. I can help answer questions regarding company policies, leave guidelines, working hours, benefits, and HR procedures. Note that all queries respect your ${user?.role || 'EMPLOYEE'} permissions.`,
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
     },
   ]);
@@ -92,7 +92,7 @@ export const ChatbotDrawer: React.FC<ChatbotDrawerProps> = ({ isOpen, onToggle, 
       {/* Floating Circular Button at Bottom Right */}
       <button
         onClick={onToggle}
-        className="fixed bottom-6 right-6 z-45 w-14 h-14 rounded-full bg-brand-gradient text-white flex items-center justify-center shadow-2xl hover:scale-105 active:scale-95 transition-all cursor-pointer group"
+        className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-45 w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-brand-gradient text-white flex items-center justify-center shadow-2xl hover:scale-105 active:scale-95 transition-all cursor-pointer group"
         title="Open AI Policy & HR Assistant"
       >
         <Bot className="w-6 h-6 text-white group-hover:rotate-12 transition-transform" />
@@ -100,7 +100,7 @@ export const ChatbotDrawer: React.FC<ChatbotDrawerProps> = ({ isOpen, onToggle, 
 
       {/* Small Popup Window at Bottom Right */}
       {isOpen && (
-        <div className="fixed bottom-22 right-6 z-50 w-80 sm:w-96 h-[460px] bg-white rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200">
+        <div className="fixed bottom-20 sm:bottom-22 left-3 right-3 sm:left-auto sm:right-6 z-50 sm:w-96 h-[min(460px,calc(100dvh-7rem))] bg-white rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200">
           {/* Header */}
           <div className="p-3.5 border-b border-slate-200 flex items-center justify-between bg-slate-50">
             <div className="flex items-center gap-2.5">
@@ -109,7 +109,7 @@ export const ChatbotDrawer: React.FC<ChatbotDrawerProps> = ({ isOpen, onToggle, 
               </div>
               <div>
                 <h3 className="text-xs font-bold text-slate-900 flex items-center gap-1.5">
-                  <span>Anusyuti Assistant</span>
+                  <span>VetanAI Assistant</span>
                   <span className="text-[9px] bg-indigo-100 text-indigo-700 px-1.5 py-0.2 rounded font-mono font-semibold">
                     RBAC
                   </span>

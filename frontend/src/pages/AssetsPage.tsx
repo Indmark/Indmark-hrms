@@ -161,7 +161,7 @@ export const AssetsPage: React.FC = () => {
 
   return (
     <div className="space-y-6">
-      <div className="bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+      <div className="bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Allocated Assets
@@ -174,7 +174,7 @@ export const AssetsPage: React.FC = () => {
               setFormError(null);
               setIsOpen(true);
             }}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#039583] hover:bg-[#023b77] text-white font-semibold text-xs shadow-sm shrink-0 border border-[#039583] cursor-pointer"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#ea580c] hover:bg-[#001c5d] text-white font-semibold text-xs shadow-sm shrink-0 border border-[#f75f00] cursor-pointer"
           >
             <Plus className="w-4 h-4" /> Allocate Asset
           </button>
@@ -204,12 +204,12 @@ export const AssetsPage: React.FC = () => {
               onClick={() => setSelectedCategory(cat.id)}
               className={`px-4 py-2 rounded-xl text-xs font-semibold transition shrink-0 flex items-center gap-2 cursor-pointer ${
                 isActive
-                  ? 'bg-[#023b77] text-white shadow-sm'
+                  ? 'bg-[#001c5d] text-white shadow-sm'
                   : 'bg-slate-50 text-slate-600 hover:bg-slate-100 border border-slate-200'
               }`}
             >
               <span>{cat.label}</span>
-              <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono ${isActive ? 'bg-[#039583] text-white' : 'bg-slate-200 text-slate-700'}`}>
+              <span className={`px-1.5 py-0.2 rounded-full text-[10px] font-mono ${isActive ? 'bg-[#ea580c] text-white' : 'bg-slate-200 text-slate-700'}`}>
                 {count}
               </span>
             </button>
@@ -472,10 +472,10 @@ export const AssetsPage: React.FC = () => {
       {selectedAssetForHistory && (
         <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-xs flex items-center justify-end p-0 sm:p-4">
           <div className="bg-white h-full sm:h-auto sm:max-h-[90vh] w-full sm:max-w-md sm:rounded-2xl shadow-2xl border border-slate-200 flex flex-col overflow-hidden animate-in slide-in-from-right duration-200">
-            <div className="p-6 bg-[#023b77] text-white flex items-center justify-between shrink-0">
+            <div className="p-6 bg-[#001c5d] text-white flex items-center justify-between shrink-0">
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-[#039583] text-white">
+                  <span className="px-2 py-0.5 rounded text-[10px] font-mono font-bold bg-[#ea580c] text-white">
                     {selectedAssetForHistory.assetTag}
                   </span>
                   <span className="text-xs text-slate-200 font-mono">{selectedAssetForHistory.serialNumber || 'No Serial #'}</span>

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { Building2 } from 'lucide-react';
-import { AnusyutiLogo } from '../components/common/anusyuti_logo';
+import { VetanAILogo } from '../components/common/vetanai_logo';
 
 interface LoginPageProps {
   onSuccess: () => void;
@@ -35,7 +35,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onSuccess, onNavigateToSig
     <div className="min-h-screen bg-slate-100 flex flex-col justify-center py-12 sm:px-6 lg:px-8 font-sans">
       <div className="sm:mx-auto sm:w-full sm:max-w-md text-center">
         <div className="inline-flex items-center justify-center px-6 py-4 rounded-2xl bg-white shadow-xl border border-slate-200/90 mx-auto transition-transform hover:scale-[1.02]">
-          <AnusyutiLogo size="lg" variant="horizontal" />
+          <VetanAILogo size="xl" variant="full" />
         </div>
         <p className="mt-4 text-xs text-slate-500 font-medium">
           Sign in to access your Human Resource Management System
@@ -106,7 +106,7 @@ export const LoginPage: React.FC<LoginPageProps> = ({ onSuccess, onNavigateToSig
             <div>
               <button
                 onClick={onNavigateToRegisterCompany}
-                className="text-xs text-[#039583] hover:text-[#027d70] font-bold cursor-pointer flex items-center justify-center gap-1 mx-auto"
+                className="text-xs text-[#c2410c] hover:text-[#c2410c] font-bold cursor-pointer flex items-center justify-center gap-1 mx-auto"
               >
                 <Building2 className="w-3.5 h-3.5" /> Register a New Company Workspace
               </button>

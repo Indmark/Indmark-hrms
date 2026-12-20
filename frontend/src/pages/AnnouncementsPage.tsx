@@ -57,7 +57,7 @@ export const AnnouncementsPage: React.FC = () => {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#023b77] text-white p-6 rounded-2xl border border-[#039583]/30 shadow-xs">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-[#001c5d] text-white p-6 rounded-2xl border border-[#f75f00]/30 shadow-xs">
         <div>
           <h1 className="text-2xl font-bold tracking-tight text-white">
             Company Broadcasts & Announcements
@@ -67,7 +67,7 @@ export const AnnouncementsPage: React.FC = () => {
         {(user?.role === 'ADMIN') && (
           <button
             onClick={() => setIsComposeOpen(true)}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#039583] hover:bg-[#023b77] text-white font-semibold text-xs shadow-sm transition-all border border-[#039583]"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#ea580c] hover:bg-[#001c5d] text-white font-semibold text-xs shadow-sm transition-all border border-[#f75f00]"
           >
             <Plus className="w-4 h-4" />
             Publish Announcement

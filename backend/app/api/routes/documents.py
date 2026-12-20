@@ -79,7 +79,7 @@ async def download(doc_id: str, user: dict = CurrentUser):
     if path:
         return FileResponse(path, filename=doc.get("fileName"), media_type=doc.get("fileType") or None)
     content = (
-        "%PDF-1.4\n% Indmark HRMS Document Vault\n"
+        "%PDF-1.4\n% VetanAI HRMS Document Vault\n"
         f"Document: {doc.get('title')}\nEmployee: {doc.get('employeeName')} ({doc.get('employeeCode')})\n"
         f"Department: {doc.get('department')}\nCategory: {doc.get('category')}\nStatus: {doc.get('status')}\n"
         f"Verified By: {doc.get('verifiedBy') or 'Pending'}\nTimestamp: {doc.get('uploadedAt')}\n"
