@@ -4,7 +4,7 @@ import path from 'path';
 import { defineConfig, loadEnv } from 'vite';
 
 // One .env at the repository root is shared with the backend. Only VITE_* values reach browser code.
-const envDir = path.resolve(__dirname, '..');
+const envDir = path.resolve(import.meta.dirname, '..');
 
 // The FastAPI backend (backend/) serves /api and /uploads; in development Vite forwards them.
 export default defineConfig(({ mode }) => {
@@ -20,7 +20,7 @@ export default defineConfig(({ mode }) => {
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
-        '@': path.resolve(__dirname, '.'),
+        '@': path.resolve(import.meta.dirname, '.'),
       },
     },
     server: {
